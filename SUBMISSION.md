@@ -4,7 +4,8 @@ BharatGen Embeddathon 2026 (IIT Bombay / Techfest). Submissions close **6 pm IST
 
 | Form field | Answer |
 |---|---|
-| Team ID | _(fill in from your registration email)_ |
+| Team ID | TM-6B3A39CB165 |
+| Competition ID | BGA-DAC5730D2A3E |
 | Team | Solo |
 | Product name | ScholarshipSaathi |
 | GitHub repository | https://github.com/kgt392/scholarshipsaathi |
@@ -12,7 +13,7 @@ BharatGen Embeddathon 2026 (IIT Bombay / Techfest). Submissions close **6 pm IST
 | Evaluation | https://github.com/kgt392/scholarshipsaathi/blob/main/evaluation/evaluation_results.md |
 | Demo link | _(recorded walkthrough video link; optional)_ |
 | AI model used | BharatGen **Param 2 Embedding 1B** (`param2-embedding`), via the event API. No other AI model. |
-| API key used | The team's event key from techfest26.bharatgen.com. Paste it only into the official form; it is never in the repository. |
+| API key used | The team's event key from techfest26.bharatgen.com. Copy it from your local `.env` (`PARAM2_API_KEY`) straight into the official form; it is never stored in the repository. |
 
 ## One-line description
 
