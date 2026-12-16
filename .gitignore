@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Databases (rebuild with: python -m scripts.import_scholarships)
+*.db
+*.db-journal
+*.sqlite3
+
+# Test / tooling
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Evaluation outputs (results_param2.json may be committed deliberately for the submission)
+evaluation/results_mock.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

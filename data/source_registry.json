@@ -1,0 +1,281 @@
+[
+  {
+    "source_id": "nsp",
+    "name": "National Scholarship Portal",
+    "url": "https://scholarships.gov.in/",
+    "type": "central_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "fetched OK",
+    "notes": "Home page listed CSSS, PM USP J&K/Ladakh and PM YASASVI Top Class School with dates. Guideline PDFs found via search; one PDF fetch returned compressed, unreadable text."
+  },
+  {
+    "source_id": "dsel-nmmss",
+    "name": "Department of School Education & Literacy – NMMSS guidelines",
+    "url": "https://www.myscheme.gov.in/schemes/nmmss",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "confirmed via official-domain search excerpt",
+    "notes": "Amount Rs 12,000/yr and income limit Rs 3.5 lakh confirmed from guideline excerpt; deadline from PIB release PRID 2330936."
+  },
+  {
+    "source_id": "pib",
+    "name": "Press Information Bureau",
+    "url": "https://pib.gov.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "search excerpts only",
+    "notes": "Used for NMMSS 2026-27 deadline extension and AICTE Pragati release."
+  },
+  {
+    "source_id": "moe",
+    "name": "Ministry of Education",
+    "url": "https://www.education.gov.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "HTTP 403 to automated fetch",
+    "notes": "Scholarship/education loan pages could not be read."
+  },
+  {
+    "source_id": "aicte",
+    "name": "All India Council for Technical Education",
+    "url": "https://www.aicte-india.org/",
+    "type": "regulator",
+    "accessed_on": "2026-12-15",
+    "access_result": "connection timed out / refused",
+    "notes": "Pragati terms confirmed instead from AICTE guidelines hosted on scholarships.gov.in (search excerpts)."
+  },
+  {
+    "source_id": "ugc",
+    "name": "University Grants Commission",
+    "url": "https://www.ugc.gov.in/",
+    "type": "regulator",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Records citing UGC are unverified."
+  },
+  {
+    "source_id": "mosje",
+    "name": "Ministry of Social Justice and Empowerment",
+    "url": "https://socialjustice.gov.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "HTTP 503 to automated fetch",
+    "notes": "Records citing MoSJE are unverified."
+  },
+  {
+    "source_id": "mota",
+    "name": "Ministry of Tribal Affairs",
+    "url": "https://tribal.nic.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "TLS certificate error",
+    "notes": "Records citing MoTA are unverified."
+  },
+  {
+    "source_id": "moma",
+    "name": "Ministry of Minority Affairs",
+    "url": "https://minorityaffairs.gov.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Records citing MoMA are unverified."
+  },
+  {
+    "source_id": "depwd",
+    "name": "Department of Empowerment of Persons with Disabilities",
+    "url": "https://depwd.gov.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Records unverified."
+  },
+  {
+    "source_id": "nos-msje",
+    "name": "National Overseas Scholarship portal (MoSJE)",
+    "url": "https://nosmsje.gov.in/",
+    "type": "central_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "ksb",
+    "name": "Kendriya Sainik Board",
+    "url": "https://ksb.gov.in/pm-scholarship.htm",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "TLS certificate error",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "mha",
+    "name": "Ministry of Home Affairs",
+    "url": "https://www.mha.gov.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "pmrf",
+    "name": "Prime Minister's Research Fellowship",
+    "url": "https://pmrf.in/",
+    "type": "central_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "HTTP 403 to automated fetch",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "inspire",
+    "name": "DST INSPIRE portal",
+    "url": "https://online-inspire.gov.in/",
+    "type": "central_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "pmvidyalaxmi",
+    "name": "PM Vidyalaxmi portal",
+    "url": "https://pmvidyalaxmi.co.in/",
+    "type": "central_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "TLS certificate error",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "mahadbt",
+    "name": "MahaDBT, Government of Maharashtra",
+    "url": "https://mahadbt.maharashtra.gov.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "HTTP 500 to automated fetch",
+    "notes": "All Maharashtra records unverified."
+  },
+  {
+    "source_id": "wb-kanyashree",
+    "name": "Kanyashree Prakalpa portal, West Bengal",
+    "url": "https://wbkanyashree.gov.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "connection refused",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "wb-svmcm",
+    "name": "SVMCM portal, West Bengal",
+    "url": "https://svmcm.wbhed.gov.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "tn-gov",
+    "name": "Government of Tamil Nadu",
+    "url": "https://www.tn.gov.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "gj-mysy",
+    "name": "MYSY portal, Gujarat",
+    "url": "https://mysy.guj.nic.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "bihar-7nishchay",
+    "name": "7 Nishchay Yuva Upmission portal, Bihar",
+    "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "not fetched",
+    "notes": "Record unverified."
+  },
+  {
+    "source_id": "myscheme",
+    "name": "myScheme (Government of India)",
+    "url": "https://www.myscheme.gov.in/",
+    "type": "central_portal",
+    "accessed_on": "2026-12-15",
+    "access_result": "HTTP 403 to automated fetch",
+    "notes": "Not used as a source."
+  },
+  {
+    "source_id": "nsp-all-schemes",
+    "name": "National Scholarship Portal – Schemes On NSP",
+    "url": "https://scholarships.gov.in/All-Scholarships",
+    "type": "central_portal",
+    "accessed_on": "2026-12-16",
+    "access_result": "copied manually by the user from the official page",
+    "notes": "Scheme names, ministries and AY 2026-27 dates (scheme open from, student application till, verification dates)."
+  },
+  {
+    "source_id": "nsp-announcements",
+    "name": "National Scholarship Portal – Students Announcements",
+    "url": "https://scholarships.gov.in/",
+    "type": "central_portal",
+    "accessed_on": "2026-12-16",
+    "access_result": "copied manually by the user from the official page",
+    "notes": "CSSS fresh/renewal till 31-12-2026; PM YASASVI school (Rajasthan, Keralam, Karnataka must wait); UDID consent for disabled students; one merit + one or more welfare schemes from AY 2026-27; OTR."
+  },
+  {
+    "source_id": "mahadbt-all-schemes",
+    "name": "MahaDBT – All Schemes (post-matric) and notice",
+    "url": "https://mahadbt.maharashtra.gov.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-16",
+    "access_result": "copied manually by the user from the official page",
+    "notes": "Department-wise scheme list; notice that AY 2026-27 fresh/renewal applications are only through MahaDBT 2.0."
+  },
+  {
+    "source_id": "mahadbt2",
+    "name": "MahaDBT 2.0 portal",
+    "url": "https://mahadbt2.maharashtra.gov.in/",
+    "type": "state_portal",
+    "accessed_on": "2026-12-16",
+    "access_result": "referenced in the official MahaDBT notice (not opened)",
+    "notes": "Application portal for AY 2026-27."
+  },
+  {
+    "source_id": "mahadbt-prematric",
+    "name": "MahaDBT Pre-Matric portal – All Schemes",
+    "url": "https://prematric.mahait.org/Landing/landingPage",
+    "type": "state_portal",
+    "accessed_on": "2026-12-16",
+    "access_result": "copied manually by the user from the official page",
+    "notes": "Pre-matric scheme list (SJSA, VJNT, Person with Disability departments)."
+  },
+  {
+    "source_id": "dosje-schemes",
+    "name": "Department of Social Justice & Empowerment – Schemes & Services (Students)",
+    "url": "https://www.dosje.gov.in/",
+    "type": "ministry",
+    "accessed_on": "2026-12-16",
+    "access_result": "copied manually by the user from the official page",
+    "notes": "List of 55 current student schemes (names and target groups only, no amounts)."
+  },
+  {
+    "source_id": "tribal-scholarship",
+    "name": "Ministry of Tribal Affairs – Scholarship & DBT",
+    "url": "https://tribal.nic.in/ScholarshiP.aspx",
+    "type": "ministry",
+    "accessed_on": "2026-12-16",
+    "access_result": "copied manually by the user from the official page",
+    "notes": "Pre-matric, post-matric, national scholarship (top class), national fellowship and overseas scholarship features and amounts."
+  },
+  {
+    "source_id": "tribal-prematric-guidelines",
+    "name": "Ministry of Tribal Affairs – Guidelines: Pre-Matric Scholarship for ST students (Classes IX & X), 2021-22 to 2025-26",
+    "url": "https://tribal.nic.in/ScholarshiP.aspx",
+    "type": "ministry",
+    "accessed_on": "2026-12-16",
+    "access_result": "PDF downloaded by user (guidelines-Pre-matric-17-Oct-2022.pdf)",
+    "notes": "Eligibility, income computation, scholarship rates, books/ad hoc grant, disability allowance, documents, suggested timeline."
+  }
+]

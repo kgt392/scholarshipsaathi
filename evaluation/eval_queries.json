@@ -1,0 +1,834 @@
+{
+  "description": "Multilingual retrieval evaluation set for ScholarshipSaathi. expected_ids are judged-relevant records in data/scholarships_official.json. Most source text is English, so Hindi/Marathi queries marked cross_language test cross-lingual retrieval directly through Param 2 (no translation). Scores must only come from real runs of evaluation/run_evaluation.py. Label update v2 (16 Dec): the first 24 queries were written before 31 more schemes were added, so schemes that clearly fit a query by their own data (education level, category, state, purpose) were added to its expected_ids; each addition is listed in 'labels_added_v2'. Labels were decided from scheme metadata, not from model output. Scores with the original labels are kept in results_param2_original_labels.json.",
+  "queries": [
+    {
+      "id": "en-01",
+      "query": "Scholarship for master's degree students",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "csss-college-university",
+        "ugc-pg-single-girl-child",
+        "aicte-pg-gate-gpat",
+        "pm-yasasvi-top-class-college",
+        "shreyas-top-class-sc",
+        "ugc-national-pg-scholarship",
+        "icar-pgs",
+        "icar-nts-pg"
+      ],
+      "notes": "Generic PG schemes",
+      "labels_added_v2": [
+        "ugc-national-pg-scholarship",
+        "icar-pgs",
+        "icar-nts-pg"
+      ]
+    },
+    {
+      "id": "en-02",
+      "query": "Financial support for college fees for poor families",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "csss-college-university",
+        "mh-rajarshi-shahu-shikshan-shulkh",
+        "pms-sc",
+        "pm-yasasvi-post-matric-obc",
+        "post-matric-minorities",
+        "gj-mysy",
+        "mh-sjsa-freeship",
+        "mh-obc-tuition-exam-fees",
+        "mh-tribal-freeship"
+      ],
+      "notes": "Fee assistance / low income",
+      "labels_added_v2": [
+        "mh-sjsa-freeship",
+        "mh-obc-tuition-exam-fees",
+        "mh-tribal-freeship"
+      ]
+    },
+    {
+      "id": "en-03",
+      "query": "Scholarship for girls studying engineering diploma",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "aicte-pragati",
+        "mh-obc-girls-professional-pms"
+      ],
+      "notes": "AICTE Pragati",
+      "labels_added_v2": [
+        "mh-obc-girls-professional-pms"
+      ]
+    },
+    {
+      "id": "en-04",
+      "query": "Fellowship for PhD research scholars",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "pmrf",
+        "ugc-net-jrf",
+        "nf-st-fellowship",
+        "icar-jrf-srf",
+        "mnre-renewable-energy-fellowship"
+      ],
+      "notes": "Research fellowships",
+      "labels_added_v2": [
+        "icar-jrf-srf",
+        "mnre-renewable-energy-fellowship"
+      ]
+    },
+    {
+      "id": "en-05",
+      "query": "Scholarship for students with disabilities",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "depwd-post-matric",
+        "depwd-top-class",
+        "aicte-saksham",
+        "depwd-pre-matric",
+        "mh-sjsa-pms-disability",
+        "mh-pwd-prematric"
+      ],
+      "notes": "Disability schemes",
+      "labels_added_v2": [
+        "depwd-pre-matric",
+        "mh-sjsa-pms-disability",
+        "mh-pwd-prematric"
+      ]
+    },
+    {
+      "id": "en-06",
+      "query": "Study abroad scholarship for masters or PhD",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "nos-sc",
+        "nos-st"
+      ],
+      "notes": "Overseas scholarships"
+    },
+    {
+      "id": "en-07",
+      "query": "Education loan interest subsidy",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "pm-vidyalaxmi",
+        "csis-interest-subsidy",
+        "br-student-credit-card"
+      ],
+      "notes": "Loan support"
+    },
+    {
+      "id": "en-08",
+      "query": "Scholarship for children of ex-servicemen",
+      "language": "english",
+      "type": "monolingual",
+      "expected_ids": [
+        "pmss-ksb",
+        "pmss-capf",
+        "mh-dhe-ex-servicemen"
+      ],
+      "notes": "Defence wards",
+      "labels_added_v2": [
+        "mh-dhe-ex-servicemen"
+      ]
+    },
+    {
+      "id": "hi-01",
+      "query": "मुझे उच्च शिक्षा के लिए आर्थिक सहायता चाहिए",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "csss-college-university",
+        "pm-yasasvi-post-matric-obc",
+        "pms-sc",
+        "post-matric-minorities",
+        "pm-yasasvi-top-class-college",
+        "ugc-national-pg-scholarship",
+        "mh-minority-higher-professional-dte"
+      ],
+      "notes": "Generic higher-education aid",
+      "labels_added_v2": [
+        "ugc-national-pg-scholarship",
+        "mh-minority-higher-professional-dte"
+      ]
+    },
+    {
+      "id": "hi-02",
+      "query": "अनुसूचित जाति के छात्रों के लिए छात्रवृत्ति",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "pms-sc",
+        "pre-matric-sc",
+        "shreyas-top-class-sc",
+        "nos-sc",
+        "mh-goi-pms-sc",
+        "mh-sjsa-freeship",
+        "mh-goi-scholarship-9th-10th"
+      ],
+      "notes": "SC schemes",
+      "labels_added_v2": [
+        "mh-sjsa-freeship",
+        "mh-goi-scholarship-9th-10th"
+      ]
+    },
+    {
+      "id": "hi-03",
+      "query": "पीएचडी शोध के लिए फेलोशिप",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "pmrf",
+        "ugc-net-jrf",
+        "nf-st-fellowship",
+        "icar-jrf-srf",
+        "mnre-renewable-energy-fellowship"
+      ],
+      "notes": "Research fellowships",
+      "labels_added_v2": [
+        "icar-jrf-srf",
+        "mnre-renewable-energy-fellowship"
+      ]
+    },
+    {
+      "id": "hi-04",
+      "query": "लड़कियों के लिए तकनीकी शिक्षा छात्रवृत्ति",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "aicte-pragati",
+        "mh-obc-girls-professional-pms"
+      ],
+      "notes": "Girls technical education",
+      "labels_added_v2": [
+        "mh-obc-girls-professional-pms"
+      ]
+    },
+    {
+      "id": "hi-05",
+      "query": "विदेश में पढ़ाई के लिए छात्रवृत्ति",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "nos-sc",
+        "nos-st"
+      ],
+      "notes": "Overseas"
+    },
+    {
+      "id": "hi-06",
+      "query": "अल्पसंख्यक छात्रों के लिए छात्रवृत्ति योजना",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "pre-matric-minorities",
+        "post-matric-minorities",
+        "mcm-minorities",
+        "mh-minority-higher-professional-dte"
+      ],
+      "notes": "Minorities",
+      "labels_added_v2": [
+        "mh-minority-higher-professional-dte"
+      ]
+    },
+    {
+      "id": "hi-07",
+      "query": "शिक्षा ऋण पर ब्याज में छूट",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "pm-vidyalaxmi",
+        "csis-interest-subsidy"
+      ],
+      "notes": "Loan interest"
+    },
+    {
+      "id": "hi-08",
+      "query": "कक्षा 9 के छात्रों के लिए मेरिट छात्रवृत्ति",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "nmmss",
+        "pm-yasasvi-top-class-school"
+      ],
+      "notes": "School merit"
+    },
+    {
+      "id": "mr-01",
+      "query": "उच्च शिक्षणासाठी शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "csss-college-university",
+        "mh-goi-pms-sc",
+        "mh-rajarshi-shahu-shikshan-shulkh",
+        "mh-vjnt-obc-sbc-pms",
+        "pm-yasasvi-top-class-college",
+        "ugc-national-pg-scholarship",
+        "mh-dhe-eklavya",
+        "mh-dhe-open-merit",
+        "mh-dhe-meritorious-senior"
+      ],
+      "notes": "Generic higher education",
+      "labels_added_v2": [
+        "ugc-national-pg-scholarship",
+        "mh-dhe-eklavya",
+        "mh-dhe-open-merit",
+        "mh-dhe-meritorious-senior"
+      ]
+    },
+    {
+      "id": "mr-02",
+      "query": "महाराष्ट्रात अभियांत्रिकी शिक्षणासाठी शिक्षण शुल्क सवलत",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-rajarshi-shahu-shikshan-shulkh",
+        "mh-sjsa-freeship",
+        "mh-obc-tuition-exam-fees",
+        "mh-tribal-freeship"
+      ],
+      "notes": "MH EBC fee reimbursement (record has Marathi name)",
+      "labels_added_v2": [
+        "mh-sjsa-freeship",
+        "mh-obc-tuition-exam-fees",
+        "mh-tribal-freeship"
+      ]
+    },
+    {
+      "id": "mr-03",
+      "query": "वसतिगृहात राहणाऱ्या विद्यार्थ्यांसाठी निर्वाह भत्ता",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-panjabrao-deshmukh-hostel",
+        "mh-sjsa-maintenance-professional"
+      ],
+      "notes": "Hostel allowance (Marathi name in record)",
+      "labels_added_v2": [
+        "mh-sjsa-maintenance-professional"
+      ]
+    },
+    {
+      "id": "mr-04",
+      "query": "अनुसूचित जमातीच्या विद्यार्थ्यांसाठी शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "mh-tribal-pms",
+        "pms-st",
+        "pre-matric-st",
+        "nfs-st-top-class",
+        "nos-st",
+        "mh-tribal-freeship"
+      ],
+      "notes": "ST schemes",
+      "labels_added_v2": [
+        "mh-tribal-freeship"
+      ]
+    },
+    {
+      "id": "mr-05",
+      "query": "मुलींसाठी शिष्यवृत्ती योजना",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "aicte-pragati",
+        "ugc-pg-single-girl-child",
+        "wb-kanyashree",
+        "tn-pudhumai-penn",
+        "mh-obc-girls-professional-pms",
+        "mh-dmer-girls-100-fee",
+        "mh-savitribai-phule-girls-prematric"
+      ],
+      "notes": "Girls",
+      "labels_added_v2": [
+        "mh-obc-girls-professional-pms",
+        "mh-dmer-girls-100-fee",
+        "mh-savitribai-phule-girls-prematric"
+      ]
+    },
+    {
+      "id": "mr-06",
+      "query": "पीएचडी संशोधनासाठी फेलोशिप",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "pmrf",
+        "ugc-net-jrf",
+        "nf-st-fellowship",
+        "icar-jrf-srf",
+        "mnre-renewable-energy-fellowship"
+      ],
+      "notes": "Research",
+      "labels_added_v2": [
+        "icar-jrf-srf",
+        "mnre-renewable-energy-fellowship"
+      ]
+    },
+    {
+      "id": "mr-07",
+      "query": "दिव्यांग विद्यार्थ्यांसाठी शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "depwd-post-matric",
+        "depwd-top-class",
+        "aicte-saksham",
+        "depwd-pre-matric",
+        "mh-sjsa-pms-disability",
+        "mh-pwd-prematric"
+      ],
+      "notes": "Disability",
+      "labels_added_v2": [
+        "depwd-pre-matric",
+        "mh-sjsa-pms-disability",
+        "mh-pwd-prematric"
+      ]
+    },
+    {
+      "id": "mr-08",
+      "query": "इतर मागासवर्गीय विद्यार्थ्यांसाठी मॅट्रिकोत्तर शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-vjnt-obc-sbc-pms",
+        "pm-yasasvi-post-matric-obc",
+        "mh-obc-girls-professional-pms"
+      ],
+      "notes": "OBC post-matric",
+      "labels_added_v2": [
+        "mh-obc-girls-professional-pms"
+      ]
+    },
+    {
+      "id": "nr-01",
+      "query": "best biryani recipe in Hyderabad",
+      "language": "english",
+      "type": "no_result",
+      "expected_ids": [],
+      "notes": "Off-topic"
+    },
+    {
+      "id": "nr-02",
+      "query": "cricket match score today",
+      "language": "english",
+      "type": "no_result",
+      "expected_ids": [],
+      "notes": "Off-topic"
+    },
+    {
+      "id": "nr-03",
+      "query": "how to repair a car engine",
+      "language": "english",
+      "type": "no_result",
+      "expected_ids": [],
+      "notes": "Off-topic"
+    },
+    {
+      "id": "nr-04",
+      "query": "आज मौसम कैसा रहेगा",
+      "language": "hindi",
+      "type": "no_result",
+      "expected_ids": [],
+      "notes": "Off-topic Hindi (weather)"
+    },
+    {
+      "id": "hi-09",
+      "query": "लड़कियों के लिए तकनीकी पढ़ाई की छात्रवृत्ति",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "aicte-pragati"
+      ],
+      "notes": "Student phrasing; English-only target"
+    },
+    {
+      "id": "hi-10",
+      "query": "दिव्यांग छात्र के लिए स्कॉलरशिप",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "depwd-post-matric",
+        "depwd-top-class",
+        "depwd-pre-matric",
+        "aicte-saksham"
+      ],
+      "notes": "Code-mixed 'स्कॉलरशिप'"
+    },
+    {
+      "id": "hi-11",
+      "query": "पुलिस शहीद के बच्चों के लिए छात्रवृत्ति",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "pmss-police-martyrs",
+        "pmss-capf"
+      ],
+      "notes": "Police martyrs' wards; record has Hindi summary"
+    },
+    {
+      "id": "hi-12",
+      "query": "बीड़ी मजदूर के बच्चों की पढ़ाई के लिए मदद",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "labour-beedi-post-matric",
+        "labour-beedi-pre-matric"
+      ],
+      "notes": "Workers' children"
+    },
+    {
+      "id": "hi-13",
+      "query": "कृषि में बीएससी करने वालों के लिए स्कॉलरशिप",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "icar-nts-ug"
+      ],
+      "notes": "Agriculture UG"
+    },
+    {
+      "id": "hi-14",
+      "query": "आदिवासी छात्रों को विदेश में पीएचडी के लिए पैसा मिलेगा क्या?",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "nos-st"
+      ],
+      "notes": "Question form, casual"
+    },
+    {
+      "id": "hi-15",
+      "query": "रेलवे कर्मचारियों के बच्चों के लिए प्रधानमंत्री छात्रवृत्ति",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "pmss-railways"
+      ],
+      "notes": "Railways PMSS"
+    },
+    {
+      "id": "hi-16",
+      "query": "IIT में पढ़ रहे ST स्टूडेंट के लिए फीस और लैपटॉप का खर्चा",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "nfs-st-top-class"
+      ],
+      "notes": "Code-mixed; books & computer allowance"
+    },
+    {
+      "id": "hi-17",
+      "query": "एमएससी करने के लिए मेरिट स्कॉलरशिप चाहिए",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "ugc-national-pg-scholarship",
+        "csss-college-university"
+      ],
+      "notes": "PG merit"
+    },
+    {
+      "id": "hi-18",
+      "query": "9वीं क्लास के आदिवासी बच्चों के लिए स्कॉलरशिप कितनी मिलती है",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "pre-matric-st"
+      ],
+      "notes": "Amount question"
+    },
+    {
+      "id": "hi-19",
+      "query": "पढ़ाई के लिए बिना गारंटी का एजुकेशन लोन",
+      "language": "hindi",
+      "type": "monolingual",
+      "expected_ids": [
+        "pm-vidyalaxmi",
+        "br-student-credit-card"
+      ],
+      "notes": "Collateral-free loan"
+    },
+    {
+      "id": "hi-20",
+      "query": "SC छात्रों के लिए IAS की फ्री कोचिंग",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "free-coaching-sc-obc"
+      ],
+      "notes": "Competitive-exam coaching"
+    },
+    {
+      "id": "hi-21",
+      "query": "mujhe engineering ke liye scholarship chahiye",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "aicte-pragati",
+        "aicte-saksham",
+        "aicte-swanath",
+        "csss-college-university",
+        "mh-rajarshi-shahu-shikshan-shulkh"
+      ],
+      "notes": "Romanised Hindi (Hinglish)"
+    },
+    {
+      "id": "hi-22",
+      "query": "ladkiyon ke liye scholarship 12th ke baad",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "aicte-pragati",
+        "tn-pudhumai-penn",
+        "wb-kanyashree",
+        "mh-obc-girls-professional-pms",
+        "mh-dmer-girls-100-fee"
+      ],
+      "notes": "Romanised Hindi (Hinglish)"
+    },
+    {
+      "id": "hi-23",
+      "query": "phd fellowship kitni milti hai monthly",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "pmrf",
+        "ugc-net-jrf",
+        "nf-st-fellowship",
+        "icar-jrf-srf"
+      ],
+      "notes": "Romanised Hindi (Hinglish)"
+    },
+    {
+      "id": "hi-24",
+      "query": "garib parivar ke bacchon ke liye college fees ki madad",
+      "language": "hindi",
+      "type": "cross_language",
+      "expected_ids": [
+        "csss-college-university",
+        "pms-sc",
+        "pm-yasasvi-post-matric-obc",
+        "mh-rajarshi-shahu-shikshan-shulkh",
+        "gj-mysy"
+      ],
+      "notes": "Romanised Hindi (Hinglish)"
+    },
+    {
+      "id": "mr-09",
+      "query": "12वी नंतर इंजिनिअरिंग साठी फी माफी मिळेल का?",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-rajarshi-shahu-shikshan-shulkh",
+        "mh-sjsa-freeship",
+        "mh-obc-tuition-exam-fees",
+        "mh-tribal-freeship"
+      ],
+      "notes": "Code-mixed Marathi question"
+    },
+    {
+      "id": "mr-10",
+      "query": "आदिवासी विद्यार्थ्यांसाठी PhD fellowship",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "nf-st-fellowship"
+      ],
+      "notes": "Code-mixed"
+    },
+    {
+      "id": "mr-11",
+      "query": "ITI मध्ये शिकणाऱ्या मुलांना stipend",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-iti-stipend"
+      ],
+      "notes": "Code-mixed"
+    },
+    {
+      "id": "mr-12",
+      "query": "hostel kharcha sathi madat",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "mh-panjabrao-deshmukh-hostel",
+        "mh-sjsa-maintenance-professional"
+      ],
+      "notes": "Romanised Marathi vs Devanagari record text"
+    },
+    {
+      "id": "mr-13",
+      "query": "मुलींना मेडिकल कॉलेजची पूर्ण फी माफ होते का?",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-dmer-girls-100-fee"
+      ],
+      "notes": "Question form"
+    },
+    {
+      "id": "mr-14",
+      "query": "माजी सैनिकांच्या मुलांसाठी शिक्षण सवलत",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-dhe-ex-servicemen",
+        "pmss-ksb"
+      ],
+      "notes": "Ex-servicemen wards"
+    },
+    {
+      "id": "mr-15",
+      "query": "दिव्यांग मुलांसाठी शाळेतील शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-pwd-prematric",
+        "depwd-pre-matric"
+      ],
+      "notes": "School-level disability"
+    },
+    {
+      "id": "mr-16",
+      "query": "सफाई काम करणाऱ्या पालकांच्या मुलांसाठी scholarship",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-unclean-occupation-prematric",
+        "pre-matric-sc"
+      ],
+      "notes": "Code-mixed"
+    },
+    {
+      "id": "mr-17",
+      "query": "OBC मुलींसाठी professional course scholarship",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-obc-girls-professional-pms"
+      ],
+      "notes": "Code-mixed"
+    },
+    {
+      "id": "mr-18",
+      "query": "अल्पसंख्याक विद्यार्थ्यांना इंजिनिअरिंग साठी शिष्यवृत्ती महाराष्ट्र",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-minority-higher-professional-dte",
+        "mcm-minorities"
+      ],
+      "notes": "Minority, professional"
+    },
+    {
+      "id": "mr-19",
+      "query": "नववी दहावीच्या विद्यार्थ्यांसाठी केंद्र सरकारची शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-goi-scholarship-9th-10th",
+        "nmmss",
+        "pre-matric-st",
+        "pre-matric-sc"
+      ],
+      "notes": "Classes 9-10"
+    },
+    {
+      "id": "mr-20",
+      "query": "गुणवंत विद्यार्थ्यांसाठी शिष्यवृत्ती ११ वी १२ वी",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-dhe-meritorious-junior",
+        "mh-rajarshi-shahu-merit-sc"
+      ],
+      "notes": "Junior college merit"
+    },
+    {
+      "id": "mr-21",
+      "query": "शेती विषयात पदवीसाठी शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "icar-nts-ug"
+      ],
+      "notes": "Agriculture UG"
+    },
+    {
+      "id": "mr-22",
+      "query": "ईशान्य भारतातील विद्यार्थ्यांसाठी शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "ugc-ishan-uday",
+        "nec-merit-ner"
+      ],
+      "notes": "North-East region"
+    },
+    {
+      "id": "mr-23",
+      "query": "शिक्षणासाठी कर्ज व्याज सवलत",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "pm-vidyalaxmi",
+        "csis-interest-subsidy"
+      ],
+      "notes": "Loan interest subsidy"
+    },
+    {
+      "id": "mr-24",
+      "query": "VJNT विद्यार्थ्यांना कॉलेज फी आणि शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-vjnt-obc-sbc-pms"
+      ],
+      "notes": "Code-mixed"
+    },
+    {
+      "id": "mr-25",
+      "query": "शाळेत शिकणाऱ्या मुलींसाठी सावित्रीबाई फुले शिष्यवृत्ती",
+      "language": "marathi",
+      "type": "monolingual",
+      "expected_ids": [
+        "mh-savitribai-phule-girls-prematric"
+      ],
+      "notes": "Named scheme"
+    },
+    {
+      "id": "mr-26",
+      "query": "mala MSc sathi scholarship pahije",
+      "language": "marathi",
+      "type": "cross_language",
+      "expected_ids": [
+        "ugc-national-pg-scholarship",
+        "csss-college-university"
+      ],
+      "notes": "Romanised Marathi"
+    },
+    {
+      "id": "nr-05",
+      "query": "नया मोबाइल फोन सस्ते में कहाँ मिलेगा",
+      "language": "hindi",
+      "type": "no_result",
+      "expected_ids": [],
+      "notes": "Off-topic"
+    },
+    {
+      "id": "nr-06",
+      "query": "पुण्यात चांगला वडापाव कुठे मिळतो?",
+      "language": "marathi",
+      "type": "no_result",
+      "expected_ids": [],
+      "notes": "Off-topic"
+    }
+  ]
+}
