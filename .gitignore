@@ -36,3 +36,4 @@ Thumbs.db
 # Local agent skills (not part of the product)
 .claude/
 skills-lock.json
+explainer-video/
