@@ -1,0 +1,33 @@
+{
+  "description": "Three needs asked in all 22 scheduled Indian languages plus English. Queries were written by the team (not reviewed by native speakers of every language). A query passes if at least one expected scheme is in the top 5 above the 0.55 threshold.",
+  "expected": {
+    "phd": ["pmrf", "ugc-net-jrf", "nf-st-fellowship", "icar-jrf-srf", "mnre-renewable-energy-fellowship", "xl-national-fellowship-for-persons-with-disabilities", "xl-ugc-single-girl-child-fellowship-savitribai-jyotirao-phule-f"],
+    "disability": ["depwd-post-matric", "depwd-top-class", "depwd-pre-matric", "mh-sjsa-pms-disability", "mh-pwd-prematric", "xl-national-fellowship-for-persons-with-disabilities"],
+    "girls_engineering": ["aicte-pragati", "mh-obc-girls-professional-pms", "mh-dmer-girls-100-fee"]
+  },
+  "queries": {
+    "english":   {"phd": "Fellowship for PhD research", "disability": "Scholarship for students with disabilities", "girls_engineering": "Scholarship for girls studying engineering"},
+    "assamese":  {"phd": "পিএইচডি গৱেষণাৰ বাবে ফেলোশ্বিপ", "disability": "দিব্যাংগ ছাত্ৰ-ছাত্ৰীৰ বাবে বৃত্তি", "girls_engineering": "অভিযান্ত্ৰিক পঢ়া ছাত্ৰীৰ বাবে বৃত্তি"},
+    "bengali":   {"phd": "পিএইচডি গবেষণার জন্য ফেলোশিপ", "disability": "প্রতিবন্ধী ছাত্রছাত্রীদের জন্য বৃত্তি", "girls_engineering": "ইঞ্জিনিয়ারিং পড়া মেয়েদের জন্য বৃত্তি"},
+    "bodo":      {"phd": "पिएचडि गवेषणानि थाखाय फेलोशिप", "disability": "दिव्यांग फरायसाफोरनि थाखाय स्कलारशिप", "girls_engineering": "इन्जिनियारिं फरायग्रा सिखलाफोरनि थाखाय स्कलारशिप"},
+    "dogri":     {"phd": "पीएचडी शोध आस्तै फैलोशिप", "disability": "दिव्यांग विद्यार्थियें आस्तै वजीफा", "girls_engineering": "इंजीनियरिंग पढ़ने आह्‌लियें कुड़ियें आस्तै वजीफा"},
+    "gujarati":  {"phd": "પીએચડી સંશોધન માટે ફેલોશિપ", "disability": "દિવ્યાંગ વિદ્યાર્થીઓ માટે શિષ્યવૃત્તિ", "girls_engineering": "એન્જિનિયરિંગ ભણતી છોકરીઓ માટે શિષ્યવૃત્તિ"},
+    "hindi":     {"phd": "पीएचडी शोध के लिए फेलोशिप", "disability": "दिव्यांग छात्रों के लिए छात्रवृत्ति", "girls_engineering": "इंजीनियरिंग पढ़ने वाली लड़कियों के लिए छात्रवृत्ति"},
+    "kannada":   {"phd": "ಪಿಎಚ್‌ಡಿ ಸಂಶೋಧನೆಗೆ ಫೆಲೋಶಿಪ್", "disability": "ಅಂಗವಿಕಲ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ", "girls_engineering": "ಎಂಜಿನಿಯರಿಂಗ್ ಓದುವ ಹುಡುಗಿಯರಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ"},
+    "kashmiri":  {"phd": "پی ایچ ڈی تحقیق خٲطرٕ فیلوشپ", "disability": "معذور طالب علمن خٲطرٕ وظیفہ", "girls_engineering": "انجینئرنگ پرن وٲلین کوٗرِن خٲطرٕ وظیفہ"},
+    "konkani":   {"phd": "पीएचडी संशोधनाखातीर फेलोशिप", "disability": "दिव्यांग विद्यार्थ्यांखातीर शिष्यवृत्ती", "girls_engineering": "इंजिनियरिंग शिकपी चलयांखातीर शिष्यवृत्ती"},
+    "maithili":  {"phd": "पीएचडी शोधक लेल फेलोशिप", "disability": "दिव्यांग छात्र सभक लेल छात्रवृत्ति", "girls_engineering": "इंजीनियरिंग पढ़ैत बेटी सभक लेल छात्रवृत्ति"},
+    "malayalam": {"phd": "പിഎച്ച്ഡി ഗവേഷണത്തിനുള്ള ഫെലോഷിപ്പ്", "disability": "ഭിന്നശേഷിയുള്ള വിദ്യാർത്ഥികൾക്കുള്ള സ്കോളർഷിപ്പ്", "girls_engineering": "എഞ്ചിനീയറിംഗ് പഠിക്കുന്ന പെൺകുട്ടികൾക്കുള്ള സ്കോളർഷിപ്പ്"},
+    "manipuri":  {"phd": "পিএইচডি রিসর্চকীদমক ফেলোশিপ", "disability": "দিব্যাংগ মহৈরোইশিংগীদমক স্কোলারশিপ", "girls_engineering": "ইঞ্জিনিয়রিং তম্লিবা নুপীমচাশিংগীদমক স্কোলারশিপ"},
+    "marathi":   {"phd": "पीएचडी संशोधनासाठी फेलोशिप", "disability": "दिव्यांग विद्यार्थ्यांसाठी शिष्यवृत्ती", "girls_engineering": "अभियांत्रिकी शिकणाऱ्या मुलींसाठी शिष्यवृत्ती"},
+    "nepali":    {"phd": "पीएचडी अनुसन्धानका लागि फेलोसिप", "disability": "अपाङ्गता भएका विद्यार्थीहरूका लागि छात्रवृत्ति", "girls_engineering": "इन्जिनियरिङ पढ्ने छात्राहरूका लागि छात्रवृत्ति"},
+    "odia":      {"phd": "ପିଏଚଡି ଗବେଷଣା ପାଇଁ ଫେଲୋସିପ୍", "disability": "ଭିନ୍ନକ୍ଷମ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ବୃତ୍ତି", "girls_engineering": "ଇଞ୍ଜିନିୟରିଂ ପଢୁଥିବା ଛାତ୍ରୀମାନଙ୍କ ପାଇଁ ବୃତ୍ତି"},
+    "punjabi":   {"phd": "ਪੀਐਚਡੀ ਖੋਜ ਲਈ ਫੈਲੋਸ਼ਿਪ", "disability": "ਅਪਾਹਜ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਵਜ਼ੀਫ਼ਾ", "girls_engineering": "ਇੰਜੀਨੀਅਰਿੰਗ ਪੜ੍ਹਨ ਵਾਲੀਆਂ ਕੁੜੀਆਂ ਲਈ ਵਜ਼ੀਫ਼ਾ"},
+    "sanskrit":  {"phd": "विद्यावारिधि-शोधार्थं अध्येतृवृत्तिः", "disability": "दिव्याङ्गछात्रेभ्यः छात्रवृत्तिः", "girls_engineering": "अभियान्त्रिकीं पठन्तीभ्यः छात्राभ्यः छात्रवृत्तिः"},
+    "santali":   {"phd": "ᱯᱤ ᱮᱪ ᱰᱤ ᱥᱮᱸᱫᱽᱨᱟ ᱞᱟᱹᱜᱤᱫ ᱯᱷᱮᱞᱚᱥᱤᱯ", "disability": "ᱵᱤᱠᱚᱞᱟᱝᱜᱚ ᱯᱟᱲᱦᱟᱣᱤᱭᱟᱹ ᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱥᱠᱚᱞᱟᱨᱥᱤᱯ", "girls_engineering": "ᱤᱧᱡᱤᱱᱤᱭᱟᱨᱤᱝ ᱯᱟᱲᱦᱟᱣ ᱠᱩᱲᱤ ᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱥᱠᱚᱞᱟᱨᱥᱤᱯ"},
+    "sindhi":    {"phd": "پي ايڇ ڊي تحقيق لاءِ فيلوشپ", "disability": "معذور شاگردن لاءِ اسڪالرشپ", "girls_engineering": "انجنيئرنگ پڙهندڙ ڇوڪرين لاءِ اسڪالرشپ"},
+    "tamil":     {"phd": "முனைவர் பட்ட ஆராய்ச்சிக்கான ஃபெலோஷிப்", "disability": "மாற்றுத்திறனாளி மாணவர்களுக்கான உதவித்தொகை", "girls_engineering": "பொறியியல் படிக்கும் மாணவிகளுக்கான உதவித்தொகை"},
+    "telugu":    {"phd": "పీహెచ్‌డీ పరిశోధనకు ఫెలోషిప్", "disability": "దివ్యాంగ విద్యార్థులకు స్కాలర్‌షిప్", "girls_engineering": "ఇంజనీరింగ్ చదివే అమ్మాయిలకు స్కాలర్‌షిప్"},
+    "urdu":      {"phd": "پی ایچ ڈی تحقیق کے لیے فیلوشپ", "disability": "معذور طلبہ کے لیے وظیفہ", "girls_engineering": "انجینئرنگ پڑھنے والی لڑکیوں کے لیے وظیفہ"}
+  }
+}

@@ -392,8 +392,10 @@ Keyword search does reasonably on English, because the scheme text is mostly Eng
 
 ## Languages tested
 
-- **Evaluated with labelled queries:** English (11), Hindi including romanised Hinglish (26), Marathi (27). 64 queries in total, see [Evaluation](#evaluation-methodology).
-- **Supported for search:** all 22 scheduled Indian languages plus English, because Param 2 Embedding is multilingual and the app auto-detects the script. We did not evaluate the other 19 languages with labelled queries. BharatGen notes that Manipuri is still weak for this model.
+**All 22 scheduled Indian languages + English.**
+
+- **All 22 + English:** the same three needs asked in every language, with real Param 2 calls. **62/69 passed (90%)**, and every language passed at least 2 of 3. See [evaluation results §1c](evaluation/evaluation_results.md) and `evaluation/results_22lang.json`.
+- **In depth:** English (11), Hindi including Hinglish (26) and Marathi (27): 64 labelled queries with Recall@5 and MRR (see [Evaluation](#evaluation-methodology)).
 - **App interface:** English, Hindi and Marathi. All interface text was written by us; no translation model is used.
 
 ## Competition compliance

@@ -29,6 +29,40 @@ Same 64 queries, same 514 passages (`python -m evaluation.keyword_baseline`, `re
 | Cross-language success | **0.885** | 0.500 |
 | Off-topic correctly answered with nothing | **1.0** | 0.0 |
 
+## 1c. All 22 scheduled languages + English
+
+`python -m evaluation.run_22lang` asks the same three needs in **all 22 scheduled Indian languages and English**, using real Param 2 calls: a PhD research fellowship, a scholarship for students with disabilities, and an engineering scholarship for girls. A question passes if a correct scheme appears in the top 5 above the 0.55 threshold. The questions are in `eval_queries_22lang.json` and the full outputs in `results_22lang.json`.
+
+**Result: 62/69 passed (90%), MRR 0.8691.** Every language passed at least 2 of 3 questions. 16 languages passed all 3.
+
+| Language | Passed |
+|---|---|
+| English | 3/3 |
+| Assamese | 3/3 |
+| Bengali | 3/3 |
+| Bodo | 2/3 |
+| Dogri | 3/3 |
+| Gujarati | 3/3 |
+| Hindi | 3/3 |
+| Kannada | 3/3 |
+| Kashmiri | 2/3 |
+| Konkani | 2/3 |
+| Maithili | 3/3 |
+| Malayalam | 3/3 |
+| Manipuri | 3/3 |
+| Marathi | 3/3 |
+| Nepali | 2/3 |
+| Odia | 3/3 |
+| Punjabi | 3/3 |
+| Sanskrit | 2/3 |
+| Santali | 3/3 |
+| Sindhi | 2/3 |
+| Tamil | 2/3 |
+| Telugu | 3/3 |
+| Urdu | 3/3 |
+
+The 7 misses were all one need: the "engineering scholarship for girls" question in Bodo, Kashmiri, Konkani, Nepali, Sindhi and Tamil, plus the PhD question in Sanskrit. In each case the app still returned a related professional-course or girls' scheme, but not one of the three expected ones. The questions were written by us; not every language was checked by a native speaker.
+
 ## 2. Spot check: six plain-language queries
 
 For each query, "relevant" means the scheme's own data matches the request (education level, purpose and target group). The rank given is the first relevant result.

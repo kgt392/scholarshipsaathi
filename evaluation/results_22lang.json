@@ -1,0 +1,2105 @@
+{
+  "generated_at": "2026-12-17T05:56:49.304108+00:00",
+  "threshold": 0.55,
+  "passed": 62,
+  "total": 69,
+  "pass_rate": 0.8986,
+  "mrr": 0.8691,
+  "per_language": {
+    "english": "3/3",
+    "assamese": "3/3",
+    "bengali": "3/3",
+    "bodo": "2/3",
+    "dogri": "3/3",
+    "gujarati": "3/3",
+    "hindi": "3/3",
+    "kannada": "3/3",
+    "kashmiri": "2/3",
+    "konkani": "2/3",
+    "maithili": "3/3",
+    "malayalam": "3/3",
+    "manipuri": "3/3",
+    "marathi": "3/3",
+    "nepali": "2/3",
+    "odia": "3/3",
+    "punjabi": "3/3",
+    "sanskrit": "2/3",
+    "santali": "3/3",
+    "sindhi": "2/3",
+    "tamil": "2/3",
+    "telugu": "3/3",
+    "urdu": "3/3"
+  },
+  "rows": [
+    {
+      "language": "english",
+      "need": "phd",
+      "query": "Fellowship for PhD research",
+      "detected": "english",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.7139
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.7103
+        ],
+        [
+          "nf-st-fellowship",
+          0.6672
+        ],
+        [
+          "icar-jrf-srf",
+          0.6651
+        ],
+        [
+          "ugc-net-jrf",
+          0.6514
+        ]
+      ]
+    },
+    {
+      "language": "english",
+      "need": "disability",
+      "query": "Scholarship for students with disabilities",
+      "detected": "english",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "depwd-top-class",
+          0.8254
+        ],
+        [
+          "depwd-post-matric",
+          0.7957
+        ],
+        [
+          "depwd-pre-matric",
+          0.7896
+        ],
+        [
+          "mh-pwd-prematric",
+          0.787
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7775
+        ]
+      ]
+    },
+    {
+      "language": "english",
+      "need": "girls_engineering",
+      "query": "Scholarship for girls studying engineering",
+      "detected": "english",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7324
+        ],
+        [
+          "ugc-pg-single-girl-child",
+          0.6863
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6836
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6795
+        ],
+        [
+          "inspire-she",
+          0.6745
+        ]
+      ]
+    },
+    {
+      "language": "assamese",
+      "need": "phd",
+      "query": "পিএইচডি গৱেষণাৰ বাবে ফেলোশ্বিপ",
+      "detected": "assamese",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6862
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6756
+        ],
+        [
+          "icar-jrf-srf",
+          0.6437
+        ],
+        [
+          "nf-st-fellowship",
+          0.6319
+        ],
+        [
+          "inspire-she",
+          0.6276
+        ]
+      ]
+    },
+    {
+      "language": "assamese",
+      "need": "disability",
+      "query": "দিব্যাংগ ছাত্ৰ-ছাত্ৰীৰ বাবে বৃত্তি",
+      "detected": "assamese",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8272
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8262
+        ],
+        [
+          "depwd-top-class",
+          0.8113
+        ],
+        [
+          "depwd-pre-matric",
+          0.792
+        ],
+        [
+          "depwd-post-matric",
+          0.7826
+        ]
+      ]
+    },
+    {
+      "language": "assamese",
+      "need": "girls_engineering",
+      "query": "অভিযান্ত্ৰিক পঢ়া ছাত্ৰীৰ বাবে বৃত্তি",
+      "detected": "assamese",
+      "pass": true,
+      "reciprocal_rank": 0.5,
+      "top5": [
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6868
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6853
+        ],
+        [
+          "mh-tribal-pms",
+          0.6846
+        ],
+        [
+          "aicte-pragati",
+          0.6832
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.681
+        ]
+      ]
+    },
+    {
+      "language": "bengali",
+      "need": "phd",
+      "query": "পিএইচডি গবেষণার জন্য ফেলোশিপ",
+      "detected": "bengali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.7001
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6836
+        ],
+        [
+          "icar-jrf-srf",
+          0.6554
+        ],
+        [
+          "nf-st-fellowship",
+          0.654
+        ],
+        [
+          "inspire-she",
+          0.6407
+        ]
+      ]
+    },
+    {
+      "language": "bengali",
+      "need": "disability",
+      "query": "প্রতিবন্ধী ছাত্রছাত্রীদের জন্য বৃত্তি",
+      "detected": "bengali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8149
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8067
+        ],
+        [
+          "depwd-top-class",
+          0.8014
+        ],
+        [
+          "depwd-pre-matric",
+          0.7904
+        ],
+        [
+          "depwd-post-matric",
+          0.7739
+        ]
+      ]
+    },
+    {
+      "language": "bengali",
+      "need": "girls_engineering",
+      "query": "ইঞ্জিনিয়ারিং পড়া মেয়েদের জন্য বৃত্তি",
+      "detected": "bengali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.68
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6773
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6657
+        ],
+        [
+          "mh-tribal-pms",
+          0.6389
+        ],
+        [
+          "mh-dmer-girls-100-fee",
+          0.6373
+        ]
+      ]
+    },
+    {
+      "language": "bodo",
+      "need": "phd",
+      "query": "पिएचडि गवेषणानि थाखाय फेलोशिप",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.693
+        ],
+        [
+          "pmrf",
+          0.6916
+        ],
+        [
+          "nf-st-fellowship",
+          0.6512
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6495
+        ],
+        [
+          "icar-jrf-srf",
+          0.6404
+        ]
+      ]
+    },
+    {
+      "language": "bodo",
+      "need": "disability",
+      "query": "दिव्यांग फरायसाफोरनि थाखाय स्कलारशिप",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.836
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8308
+        ],
+        [
+          "depwd-top-class",
+          0.826
+        ],
+        [
+          "depwd-pre-matric",
+          0.7897
+        ],
+        [
+          "depwd-post-matric",
+          0.785
+        ]
+      ]
+    },
+    {
+      "language": "bodo",
+      "need": "girls_engineering",
+      "query": "इन्जिनियारिं फरायग्रा सिखलाफोरनि थाखाय स्कलारशिप",
+      "detected": "hindi",
+      "pass": false,
+      "reciprocal_rank": 0.1429,
+      "top5": [
+        [
+          "mh-minority-higher-professional-dte",
+          0.7101
+        ],
+        [
+          "inspire-she",
+          0.7097
+        ],
+        [
+          "mh-tribal-pms",
+          0.6972
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.6901
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6856
+        ]
+      ]
+    },
+    {
+      "language": "dogri",
+      "need": "phd",
+      "query": "पीएचडी शोध आस्तै फैलोशिप",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6719
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6555
+        ],
+        [
+          "icar-jrf-srf",
+          0.6357
+        ],
+        [
+          "nf-st-fellowship",
+          0.6245
+        ],
+        [
+          "inspire-she",
+          0.6191
+        ]
+      ]
+    },
+    {
+      "language": "dogri",
+      "need": "disability",
+      "query": "दिव्यांग विद्यार्थियें आस्तै वजीफा",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8317
+        ],
+        [
+          "depwd-top-class",
+          0.8275
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8261
+        ],
+        [
+          "depwd-pre-matric",
+          0.7974
+        ],
+        [
+          "depwd-post-matric",
+          0.7934
+        ]
+      ]
+    },
+    {
+      "language": "dogri",
+      "need": "girls_engineering",
+      "query": "इंजीनियरिंग पढ़ने आह्‌लियें कुड़ियें आस्तै वजीफा",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7033
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.7024
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.7021
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.7
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6946
+        ]
+      ]
+    },
+    {
+      "language": "gujarati",
+      "need": "phd",
+      "query": "પીએચડી સંશોધન માટે ફેલોશિપ",
+      "detected": "gujarati",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.687
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.668
+        ],
+        [
+          "icar-jrf-srf",
+          0.6403
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6334
+        ],
+        [
+          "inspire-she",
+          0.6311
+        ]
+      ]
+    },
+    {
+      "language": "gujarati",
+      "need": "disability",
+      "query": "દિવ્યાંગ વિદ્યાર્થીઓ માટે શિષ્યવૃત્તિ",
+      "detected": "gujarati",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8331
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8235
+        ],
+        [
+          "depwd-top-class",
+          0.821
+        ],
+        [
+          "depwd-pre-matric",
+          0.8003
+        ],
+        [
+          "depwd-post-matric",
+          0.7865
+        ]
+      ]
+    },
+    {
+      "language": "gujarati",
+      "need": "girls_engineering",
+      "query": "એન્જિનિયરિંગ ભણતી છોકરીઓ માટે શિષ્યવૃત્તિ",
+      "detected": "gujarati",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7121
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.7073
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6981
+        ],
+        [
+          "ugc-pg-single-girl-child",
+          0.6848
+        ],
+        [
+          "inspire-she",
+          0.6806
+        ]
+      ]
+    },
+    {
+      "language": "hindi",
+      "need": "phd",
+      "query": "पीएचडी शोध के लिए फेलोशिप",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.7082
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6917
+        ],
+        [
+          "nf-st-fellowship",
+          0.6561
+        ],
+        [
+          "icar-jrf-srf",
+          0.6529
+        ],
+        [
+          "ugc-net-jrf",
+          0.6312
+        ]
+      ]
+    },
+    {
+      "language": "hindi",
+      "need": "disability",
+      "query": "दिव्यांग छात्रों के लिए छात्रवृत्ति",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8382
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.833
+        ],
+        [
+          "depwd-top-class",
+          0.8189
+        ],
+        [
+          "depwd-pre-matric",
+          0.8077
+        ],
+        [
+          "depwd-post-matric",
+          0.7904
+        ]
+      ]
+    },
+    {
+      "language": "hindi",
+      "need": "girls_engineering",
+      "query": "इंजीनियरिंग पढ़ने वाली लड़कियों के लिए छात्रवृत्ति",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7183
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.7052
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6948
+        ],
+        [
+          "mh-tribal-pms",
+          0.6791
+        ],
+        [
+          "ugc-pg-single-girl-child",
+          0.6774
+        ]
+      ]
+    },
+    {
+      "language": "kannada",
+      "need": "phd",
+      "query": "ಪಿಎಚ್‌ಡಿ ಸಂಶೋಧನೆಗೆ ಫೆಲೋಶಿಪ್",
+      "detected": "kannada",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6973
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6693
+        ],
+        [
+          "icar-jrf-srf",
+          0.6408
+        ],
+        [
+          "nf-st-fellowship",
+          0.6295
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.62
+        ]
+      ]
+    },
+    {
+      "language": "kannada",
+      "need": "disability",
+      "query": "ಅಂಗವಿಕಲ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+      "detected": "kannada",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8127
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7985
+        ],
+        [
+          "depwd-top-class",
+          0.7833
+        ],
+        [
+          "depwd-pre-matric",
+          0.7705
+        ],
+        [
+          "depwd-post-matric",
+          0.7578
+        ]
+      ]
+    },
+    {
+      "language": "kannada",
+      "need": "girls_engineering",
+      "query": "ಎಂಜಿನಿಯರಿಂಗ್ ಓದುವ ಹುಡುಗಿಯರಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ",
+      "detected": "kannada",
+      "pass": true,
+      "reciprocal_rank": 0.5,
+      "top5": [
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6977
+        ],
+        [
+          "aicte-pragati",
+          0.6863
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6822
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.68
+        ],
+        [
+          "mh-tribal-pms",
+          0.6779
+        ]
+      ]
+    },
+    {
+      "language": "kashmiri",
+      "need": "phd",
+      "query": "پی ایچ ڈی تحقیق خٲطرٕ فیلوشپ",
+      "detected": "kashmiri",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6633
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6516
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6203
+        ],
+        [
+          "icar-jrf-srf",
+          0.6196
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6124
+        ]
+      ]
+    },
+    {
+      "language": "kashmiri",
+      "need": "disability",
+      "query": "معذور طالب علمن خٲطرٕ وظیفہ",
+      "detected": "kashmiri",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "depwd-top-class",
+          0.8139
+        ],
+        [
+          "mh-pwd-prematric",
+          0.8047
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7951
+        ],
+        [
+          "depwd-pre-matric",
+          0.7914
+        ],
+        [
+          "depwd-post-matric",
+          0.7812
+        ]
+      ]
+    },
+    {
+      "language": "kashmiri",
+      "need": "girls_engineering",
+      "query": "انجینئرنگ پرن وٲلین کوٗرِن خٲطرٕ وظیفہ",
+      "detected": "kashmiri",
+      "pass": false,
+      "reciprocal_rank": 0.125,
+      "top5": [
+        [
+          "mh-sjsa-maintenance-professional",
+          0.6263
+        ],
+        [
+          "mh-iti-stipend",
+          0.6107
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6036
+        ],
+        [
+          "aicte-swanath",
+          0.588
+        ],
+        [
+          "nec-merit-ner",
+          0.5839
+        ]
+      ]
+    },
+    {
+      "language": "konkani",
+      "need": "phd",
+      "query": "पीएचडी संशोधनाखातीर फेलोशिप",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.7026
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6947
+        ],
+        [
+          "nf-st-fellowship",
+          0.6587
+        ],
+        [
+          "icar-jrf-srf",
+          0.6548
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6356
+        ]
+      ]
+    },
+    {
+      "language": "konkani",
+      "need": "disability",
+      "query": "दिव्यांग विद्यार्थ्यांखातीर शिष्यवृत्ती",
+      "detected": "marathi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.85
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8428
+        ],
+        [
+          "depwd-top-class",
+          0.8129
+        ],
+        [
+          "depwd-pre-matric",
+          0.7943
+        ],
+        [
+          "depwd-post-matric",
+          0.7801
+        ]
+      ]
+    },
+    {
+      "language": "konkani",
+      "need": "girls_engineering",
+      "query": "इंजिनियरिंग शिकपी चलयांखातीर शिष्यवृत्ती",
+      "detected": "marathi",
+      "pass": false,
+      "reciprocal_rank": 0.1429,
+      "top5": [
+        [
+          "mh-sjsa-maintenance-professional",
+          0.7356
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.7349
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.7258
+        ],
+        [
+          "mh-pwd-prematric",
+          0.7153
+        ],
+        [
+          "mh-tribal-pms",
+          0.7141
+        ]
+      ]
+    },
+    {
+      "language": "maithili",
+      "need": "phd",
+      "query": "पीएचडी शोधक लेल फेलोशिप",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.711
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6934
+        ],
+        [
+          "nf-st-fellowship",
+          0.6593
+        ],
+        [
+          "icar-jrf-srf",
+          0.6576
+        ],
+        [
+          "ugc-net-jrf",
+          0.6322
+        ]
+      ]
+    },
+    {
+      "language": "maithili",
+      "need": "disability",
+      "query": "दिव्यांग छात्र सभक लेल छात्रवृत्ति",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.839
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.835
+        ],
+        [
+          "depwd-top-class",
+          0.8187
+        ],
+        [
+          "depwd-pre-matric",
+          0.8048
+        ],
+        [
+          "depwd-post-matric",
+          0.788
+        ]
+      ]
+    },
+    {
+      "language": "maithili",
+      "need": "girls_engineering",
+      "query": "इंजीनियरिंग पढ़ैत बेटी सभक लेल छात्रवृत्ति",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 0.5,
+      "top5": [
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.7225
+        ],
+        [
+          "aicte-pragati",
+          0.7124
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.6965
+        ],
+        [
+          "mh-dmer-girls-100-fee",
+          0.6879
+        ],
+        [
+          "ugc-pg-single-girl-child",
+          0.6794
+        ]
+      ]
+    },
+    {
+      "language": "malayalam",
+      "need": "phd",
+      "query": "പിഎച്ച്ഡി ഗവേഷണത്തിനുള്ള ഫെലോഷിപ്പ്",
+      "detected": "malayalam",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.7048
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6731
+        ],
+        [
+          "icar-jrf-srf",
+          0.6435
+        ],
+        [
+          "nf-st-fellowship",
+          0.6397
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6353
+        ]
+      ]
+    },
+    {
+      "language": "malayalam",
+      "need": "disability",
+      "query": "ഭിന്നശേഷിയുള്ള വിദ്യാർത്ഥികൾക്കുള്ള സ്കോളർഷിപ്പ്",
+      "detected": "malayalam",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "depwd-top-class",
+          0.8186
+        ],
+        [
+          "mh-pwd-prematric",
+          0.8179
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7981
+        ],
+        [
+          "depwd-pre-matric",
+          0.7929
+        ],
+        [
+          "depwd-post-matric",
+          0.7849
+        ]
+      ]
+    },
+    {
+      "language": "malayalam",
+      "need": "girls_engineering",
+      "query": "എഞ്ചിനീയറിംഗ് പഠിക്കുന്ന പെൺകുട്ടികൾക്കുള്ള സ്കോളർഷിപ്പ്",
+      "detected": "malayalam",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7219
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.7007
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.7007
+        ],
+        [
+          "mh-dmer-girls-100-fee",
+          0.6896
+        ],
+        [
+          "ugc-pg-single-girl-child",
+          0.6861
+        ]
+      ]
+    },
+    {
+      "language": "manipuri",
+      "need": "phd",
+      "query": "পিএইচডি রিসর্চকীদমক ফেলোশিপ",
+      "detected": "bengali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.707
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6866
+        ],
+        [
+          "icar-jrf-srf",
+          0.6582
+        ],
+        [
+          "nf-st-fellowship",
+          0.6574
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6495
+        ]
+      ]
+    },
+    {
+      "language": "manipuri",
+      "need": "disability",
+      "query": "দিব্যাংগ মহৈরোইশিংগীদমক স্কোলারশিপ",
+      "detected": "bengali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8249
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.821
+        ],
+        [
+          "depwd-top-class",
+          0.8051
+        ],
+        [
+          "depwd-pre-matric",
+          0.7732
+        ],
+        [
+          "depwd-post-matric",
+          0.7688
+        ]
+      ]
+    },
+    {
+      "language": "manipuri",
+      "need": "girls_engineering",
+      "query": "ইঞ্জিনিয়রিং তম্লিবা নুপীমচাশিংগীদমক স্কোলারশিপ",
+      "detected": "bengali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7173
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.7155
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.7017
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.7003
+        ],
+        [
+          "mh-tribal-pms",
+          0.6951
+        ]
+      ]
+    },
+    {
+      "language": "marathi",
+      "need": "phd",
+      "query": "पीएचडी संशोधनासाठी फेलोशिप",
+      "detected": "marathi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.7121
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6934
+        ],
+        [
+          "icar-jrf-srf",
+          0.6582
+        ],
+        [
+          "nf-st-fellowship",
+          0.6568
+        ],
+        [
+          "ugc-net-jrf",
+          0.6319
+        ]
+      ]
+    },
+    {
+      "language": "marathi",
+      "need": "disability",
+      "query": "दिव्यांग विद्यार्थ्यांसाठी शिष्यवृत्ती",
+      "detected": "marathi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8494
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8423
+        ],
+        [
+          "depwd-top-class",
+          0.8127
+        ],
+        [
+          "depwd-pre-matric",
+          0.7926
+        ],
+        [
+          "depwd-post-matric",
+          0.7779
+        ]
+      ]
+    },
+    {
+      "language": "marathi",
+      "need": "girls_engineering",
+      "query": "अभियांत्रिकी शिकणाऱ्या मुलींसाठी शिष्यवृत्ती",
+      "detected": "marathi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7287
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.7267
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.7142
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.6967
+        ],
+        [
+          "mh-dmer-girls-100-fee",
+          0.6903
+        ]
+      ]
+    },
+    {
+      "language": "nepali",
+      "need": "phd",
+      "query": "पीएचडी अनुसन्धानका लागि फेलोसिप",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6894
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6733
+        ],
+        [
+          "icar-jrf-srf",
+          0.6428
+        ],
+        [
+          "nf-st-fellowship",
+          0.6288
+        ],
+        [
+          "ugc-net-jrf",
+          0.6185
+        ]
+      ]
+    },
+    {
+      "language": "nepali",
+      "need": "disability",
+      "query": "अपाङ्गता भएका विद्यार्थीहरूका लागि छात्रवृत्ति",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8145
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.804
+        ],
+        [
+          "depwd-top-class",
+          0.8028
+        ],
+        [
+          "depwd-pre-matric",
+          0.7889
+        ],
+        [
+          "depwd-post-matric",
+          0.7728
+        ]
+      ]
+    },
+    {
+      "language": "nepali",
+      "need": "girls_engineering",
+      "query": "इन्जिनियरिङ पढ्ने छात्राहरूका लागि छात्रवृत्ति",
+      "detected": "hindi",
+      "pass": false,
+      "reciprocal_rank": 0.1,
+      "top5": [
+        [
+          "mh-minority-higher-professional-dte",
+          0.7039
+        ],
+        [
+          "mh-tribal-pms",
+          0.7015
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.6952
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6913
+        ],
+        [
+          "inspire-she",
+          0.6876
+        ]
+      ]
+    },
+    {
+      "language": "odia",
+      "need": "phd",
+      "query": "ପିଏଚଡି ଗବେଷଣା ପାଇଁ ଫେଲୋସିପ୍",
+      "detected": "odia",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.688
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6697
+        ],
+        [
+          "nf-st-fellowship",
+          0.6421
+        ],
+        [
+          "icar-jrf-srf",
+          0.6381
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6364
+        ]
+      ]
+    },
+    {
+      "language": "odia",
+      "need": "disability",
+      "query": "ଭିନ୍ନକ୍ଷମ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ ବୃତ୍ତି",
+      "detected": "odia",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8201
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8201
+        ],
+        [
+          "depwd-top-class",
+          0.8126
+        ],
+        [
+          "depwd-pre-matric",
+          0.7892
+        ],
+        [
+          "depwd-post-matric",
+          0.7813
+        ]
+      ]
+    },
+    {
+      "language": "odia",
+      "need": "girls_engineering",
+      "query": "ଇଞ୍ଜିନିୟରିଂ ପଢୁଥିବା ଛାତ୍ରୀମାନଙ୍କ ପାଇଁ ବୃତ୍ତି",
+      "detected": "odia",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-obc-girls-professional-pms",
+          0.71
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.7089
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.7077
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.6931
+        ],
+        [
+          "mh-tribal-pms",
+          0.6926
+        ]
+      ]
+    },
+    {
+      "language": "punjabi",
+      "need": "phd",
+      "query": "ਪੀਐਚਡੀ ਖੋਜ ਲਈ ਫੈਲੋਸ਼ਿਪ",
+      "detected": "punjabi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6827
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6664
+        ],
+        [
+          "icar-jrf-srf",
+          0.6337
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6276
+        ],
+        [
+          "nf-st-fellowship",
+          0.6254
+        ]
+      ]
+    },
+    {
+      "language": "punjabi",
+      "need": "disability",
+      "query": "ਅਪਾਹਜ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਵਜ਼ੀਫ਼ਾ",
+      "detected": "punjabi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8081
+        ],
+        [
+          "depwd-top-class",
+          0.7978
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7932
+        ],
+        [
+          "depwd-pre-matric",
+          0.7747
+        ],
+        [
+          "depwd-post-matric",
+          0.7601
+        ]
+      ]
+    },
+    {
+      "language": "punjabi",
+      "need": "girls_engineering",
+      "query": "ਇੰਜੀਨੀਅਰਿੰਗ ਪੜ੍ਹਨ ਵਾਲੀਆਂ ਕੁੜੀਆਂ ਲਈ ਵਜ਼ੀਫ਼ਾ",
+      "detected": "punjabi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-obc-girls-professional-pms",
+          0.6908
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6884
+        ],
+        [
+          "aicte-pragati",
+          0.6792
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6767
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.6746
+        ]
+      ]
+    },
+    {
+      "language": "sanskrit",
+      "need": "phd",
+      "query": "विद्यावारिधि-शोधार्थं अध्येतृवृत्तिः",
+      "detected": "hindi",
+      "pass": false,
+      "reciprocal_rank": 0.0,
+      "top5": [
+        [
+          "mh-dhe-eklavya",
+          0.6875
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.6656
+        ],
+        [
+          "mh-dhe-meritorious-senior",
+          0.649
+        ],
+        [
+          "mh-tribal-pms",
+          0.6457
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.6432
+        ]
+      ]
+    },
+    {
+      "language": "sanskrit",
+      "need": "disability",
+      "query": "दिव्याङ्गछात्रेभ्यः छात्रवृत्तिः",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8418
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8387
+        ],
+        [
+          "depwd-top-class",
+          0.808
+        ],
+        [
+          "depwd-pre-matric",
+          0.7851
+        ],
+        [
+          "depwd-post-matric",
+          0.7742
+        ]
+      ]
+    },
+    {
+      "language": "sanskrit",
+      "need": "girls_engineering",
+      "query": "अभियान्त्रिकीं पठन्तीभ्यः छात्राभ्यः छात्रवृत्तिः",
+      "detected": "hindi",
+      "pass": true,
+      "reciprocal_rank": 0.3333,
+      "top5": [
+        [
+          "mh-minority-higher-professional-dte",
+          0.7264
+        ],
+        [
+          "mh-tribal-pms",
+          0.7208
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.7151
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.7133
+        ],
+        [
+          "mh-pwd-prematric",
+          0.707
+        ]
+      ]
+    },
+    {
+      "language": "santali",
+      "need": "phd",
+      "query": "ᱯᱤ ᱮᱪ ᱰᱤ ᱥᱮᱸᱫᱽᱨᱟ ᱞᱟᱹᱜᱤᱫ ᱯᱷᱮᱞᱚᱥᱤᱯ",
+      "detected": "santali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6637
+        ],
+        [
+          "pmrf",
+          0.6623
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6405
+        ],
+        [
+          "icar-pgs",
+          0.6357
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6336
+        ]
+      ]
+    },
+    {
+      "language": "santali",
+      "need": "disability",
+      "query": "ᱵᱤᱠᱚᱞᱟᱝᱜᱚ ᱯᱟᱲᱦᱟᱣᱤᱭᱟᱹ ᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱥᱠᱚᱞᱟᱨᱥᱤᱯ",
+      "detected": "santali",
+      "pass": true,
+      "reciprocal_rank": 0.5,
+      "top5": [
+        [
+          "mh-minority-higher-professional-dte",
+          0.7447
+        ],
+        [
+          "mh-pwd-prematric",
+          0.7282
+        ],
+        [
+          "mh-tribal-pms",
+          0.7171
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7132
+        ],
+        [
+          "xl-banishree-scholarship-for-students-with-special-needs",
+          0.6937
+        ]
+      ]
+    },
+    {
+      "language": "santali",
+      "need": "girls_engineering",
+      "query": "ᱤᱧᱡᱤᱱᱤᱭᱟᱨᱤᱝ ᱯᱟᱲᱦᱟᱣ ᱠᱩᱲᱤ ᱠᱚ ᱞᱟᱹᱜᱤᱫ ᱥᱠᱚᱞᱟᱨᱥᱤᱯ",
+      "detected": "santali",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-obc-girls-professional-pms",
+          0.7017
+        ],
+        [
+          "aicte-pragati",
+          0.6903
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.6896
+        ],
+        [
+          "inspire-she",
+          0.6842
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6787
+        ]
+      ]
+    },
+    {
+      "language": "sindhi",
+      "need": "phd",
+      "query": "پي ايڇ ڊي تحقيق لاءِ فيلوشپ",
+      "detected": "sindhi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6172
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.5948
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.5898
+        ],
+        [
+          "icar-pgs",
+          0.5792
+        ],
+        [
+          "icar-jrf-srf",
+          0.5724
+        ]
+      ]
+    },
+    {
+      "language": "sindhi",
+      "need": "disability",
+      "query": "معذور شاگردن لاءِ اسڪالرشپ",
+      "detected": "sindhi",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.7934
+        ],
+        [
+          "depwd-top-class",
+          0.7796
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7746
+        ],
+        [
+          "depwd-pre-matric",
+          0.7562
+        ],
+        [
+          "aicte-saksham",
+          0.7448
+        ]
+      ]
+    },
+    {
+      "language": "sindhi",
+      "need": "girls_engineering",
+      "query": "انجنيئرنگ پڙهندڙ ڇوڪرين لاءِ اسڪالرشپ",
+      "detected": "sindhi",
+      "pass": false,
+      "reciprocal_rank": 0.125,
+      "top5": [
+        [
+          "inspire-she",
+          0.6974
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.66
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.6591
+        ],
+        [
+          "mh-pwd-prematric",
+          0.6499
+        ],
+        [
+          "mh-tribal-pms",
+          0.6425
+        ]
+      ]
+    },
+    {
+      "language": "tamil",
+      "need": "phd",
+      "query": "முனைவர் பட்ட ஆராய்ச்சிக்கான ஃபெலோஷிப்",
+      "detected": "tamil",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.702
+        ],
+        [
+          "icar-jrf-srf",
+          0.6777
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6755
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6668
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.662
+        ]
+      ]
+    },
+    {
+      "language": "tamil",
+      "need": "disability",
+      "query": "மாற்றுத்திறனாளி மாணவர்களுக்கான உதவித்தொகை",
+      "detected": "tamil",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "depwd-top-class",
+          0.8063
+        ],
+        [
+          "mh-pwd-prematric",
+          0.7984
+        ],
+        [
+          "depwd-pre-matric",
+          0.7979
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.7884
+        ],
+        [
+          "depwd-post-matric",
+          0.7694
+        ]
+      ]
+    },
+    {
+      "language": "tamil",
+      "need": "girls_engineering",
+      "query": "பொறியியல் படிக்கும் மாணவிகளுக்கான உதவித்தொகை",
+      "detected": "tamil",
+      "pass": false,
+      "reciprocal_rank": 0.0,
+      "top5": [
+        [
+          "mh-tribal-pms",
+          0.7128
+        ],
+        [
+          "mh-sjsa-maintenance-professional",
+          0.6996
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.6944
+        ],
+        [
+          "nec-merit-ner",
+          0.693
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6865
+        ]
+      ]
+    },
+    {
+      "language": "telugu",
+      "need": "phd",
+      "query": "పీహెచ్‌డీ పరిశోధనకు ఫెలోషిప్",
+      "detected": "telugu",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6919
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6738
+        ],
+        [
+          "icar-jrf-srf",
+          0.6447
+        ],
+        [
+          "nf-st-fellowship",
+          0.6369
+        ],
+        [
+          "mh-dhe-eklavya",
+          0.6315
+        ]
+      ]
+    },
+    {
+      "language": "telugu",
+      "need": "disability",
+      "query": "దివ్యాంగ విద్యార్థులకు స్కాలర్‌షిప్",
+      "detected": "telugu",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-pwd-prematric",
+          0.8226
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8124
+        ],
+        [
+          "depwd-top-class",
+          0.8012
+        ],
+        [
+          "depwd-pre-matric",
+          0.777
+        ],
+        [
+          "depwd-post-matric",
+          0.7715
+        ]
+      ]
+    },
+    {
+      "language": "telugu",
+      "need": "girls_engineering",
+      "query": "ఇంజనీరింగ్ చదివే అమ్మాయిలకు స్కాలర్‌షిప్",
+      "detected": "telugu",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "mh-obc-girls-professional-pms",
+          0.7018
+        ],
+        [
+          "inspire-she",
+          0.6979
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6975
+        ],
+        [
+          "aicte-pragati",
+          0.6971
+        ],
+        [
+          "mh-minority-higher-professional-dte",
+          0.6816
+        ]
+      ]
+    },
+    {
+      "language": "urdu",
+      "need": "phd",
+      "query": "پی ایچ ڈی تحقیق کے لیے فیلوشپ",
+      "detected": "urdu",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "pmrf",
+          0.6737
+        ],
+        [
+          "xl-national-fellowship-for-persons-with-disabilities",
+          0.6632
+        ],
+        [
+          "icar-jrf-srf",
+          0.6277
+        ],
+        [
+          "ugc-national-pg-scholarship",
+          0.6245
+        ],
+        [
+          "icar-pgs",
+          0.6134
+        ]
+      ]
+    },
+    {
+      "language": "urdu",
+      "need": "disability",
+      "query": "معذور طلبہ کے لیے وظیفہ",
+      "detected": "urdu",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "depwd-top-class",
+          0.8172
+        ],
+        [
+          "mh-pwd-prematric",
+          0.8171
+        ],
+        [
+          "mh-sjsa-pms-disability",
+          0.8098
+        ],
+        [
+          "depwd-pre-matric",
+          0.7982
+        ],
+        [
+          "depwd-post-matric",
+          0.7874
+        ]
+      ]
+    },
+    {
+      "language": "urdu",
+      "need": "girls_engineering",
+      "query": "انجینئرنگ پڑھنے والی لڑکیوں کے لیے وظیفہ",
+      "detected": "urdu",
+      "pass": true,
+      "reciprocal_rank": 1.0,
+      "top5": [
+        [
+          "aicte-pragati",
+          0.7343
+        ],
+        [
+          "ugc-pg-single-girl-child",
+          0.7047
+        ],
+        [
+          "mh-obc-girls-professional-pms",
+          0.699
+        ],
+        [
+          "mh-savitribai-phule-girls-prematric",
+          0.6955
+        ],
+        [
+          "inspire-she",
+          0.6944
+        ]
+      ]
+    }
+  ]
+}
