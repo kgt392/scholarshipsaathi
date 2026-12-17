@@ -1,13 +1,18 @@
 # Deploying to Hugging Face Spaces
 
-1. Make the GitHub repository public (the Space builds from it).
-2. On huggingface.co: **New Space**, name `scholarshipsaathi`, SDK **Docker**, template **Blank**, hardware **CPU basic (free)**, visibility **Public**.
-3. In the Space, **Files → Add file → Create a new file**:
-   - `Dockerfile`: paste the contents of `deploy/huggingface/Dockerfile`.
-   - `README.md`: replace it with the contents of `deploy/huggingface/SPACE_README.md`.
-4. **Settings → Variables and secrets → New secret** (secrets stay private):
-   - `PARAM2_API_URL`: the event endpoint
-   - `PARAM2_API_KEY`: the team key
-5. The Space builds (about 5 minutes) and starts. Start-up embeds the 117 schemes with Param 2 (about 1–2 minutes), then the app opens at `https://huggingface.co/spaces/<user>/scholarshipsaathi`.
+The Space builds directly from the public GitHub repository.
 
-The API key is used only on the server; visitors never see it. Event API access ends at 7 pm IST on 17 Dec 2026. After that, search returns a clear "unavailable" message, while browsing, filters, bookmarks, comparison and reminders keep working.
+1. Create a new Space with SDK **Docker**, template **Blank** and hardware **CPU basic**.
+2. Add two files to the Space:
+   - `Dockerfile`, with the contents of [`Dockerfile`](Dockerfile)
+   - `README.md`, with the contents of [`SPACE_README.md`](SPACE_README.md). Its front matter sets `sdk: docker` and `app_port: 7860`.
+3. Under **Settings → Variables and secrets**, add two secrets:
+   - `PARAM2_API_URL`: the Param 2 embeddings endpoint
+   - `PARAM2_API_KEY`: the API key
+4. The Space builds in about 5–10 minutes. On start-up, [`start.sh`](start.sh):
+   - imports the 117 schemes;
+   - embeds them with Param 2 (about 1–2 minutes);
+   - starts the FastAPI backend on port 8000;
+   - serves the Streamlit app on port 7860.
+
+The API key stays server-side, so visitors never see it. If Param 2 is unreachable, search returns a clear "unavailable" message, and browsing, filters, bookmarks, comparison and reminders keep working.

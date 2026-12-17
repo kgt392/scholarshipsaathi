@@ -241,9 +241,13 @@ Interactive docs are at `http://127.0.0.1:8000/docs` once the backend is running
 
 ## Setup on Windows 11
 
-Run these in the VS Code terminal (PowerShell) from the project folder.
+Run these in PowerShell.
 
 ```powershell
+# 0. Get the code
+git clone https://github.com/kgt392/scholarshipsaathi.git
+cd scholarshipsaathi
+
 # 1. Create the virtual environment (once)
 python -m venv .venv
 
@@ -276,18 +280,7 @@ pytest
 
 The backend runs at http://127.0.0.1:8000 (docs at `/docs`) and the frontend at http://localhost:8501. The frontend finds the backend through `BACKEND_URL`.
 
-**Starting again after restarting VS Code:** open two terminals and run `.\.venv\Scripts\Activate.ps1` in each. Then run `uvicorn backend.main:app --reload` in one and `streamlit run frontend/app.py` in the other. The database persists in `data/scholarshipsaathi.db`.
-
-**Git:**
-```powershell
-git init
-git add .
-git commit -m "ScholarshipSaathi initial commit"
-git branch -M main
-git remote add origin https://github.com/<your-username>/scholarshipsaathi.git
-git push -u origin main
-```
-`.env` and `*.db` are in `.gitignore`. Never commit API keys.
+**Restarting later:** activate `.venv` in two terminals, then run `uvicorn backend.main:app --reload` in one and `streamlit run frontend/app.py` in the other. The database persists in `data/scholarshipsaathi.db`. `.env` and `*.db` are git-ignored.
 
 ## Environment variables
 
@@ -380,10 +373,10 @@ Keyword search does reasonably on English, because the scheme text is mostly Eng
 
 ## Repository layout
 
-| Checklist location | In this repo |
+| Standard location | In this repo |
 |---|---|
 | `README.md` | this file |
-| `.env.example` | variable names only (the key goes in the form, never in the repo) |
+| `.env.example` | variable names only; no secrets are committed |
 | `.gitignore` | lists `.env` and `.env.*` |
 | `requirements.txt` | Python dependencies |
 | `src/` (all code) | **`backend/`** (FastAPI API, search, Param 2 client, database) and **`frontend/`** (Streamlit interface), plus `scripts/` (import, embed, validate) and `tests/` (127 tests). See [`src/README.md`](src/README.md) |
@@ -443,7 +436,7 @@ Every record links to its own official source. The full list, with access dates,
 
 ## Running with Param 2 (fresh setup)
 
-1. Copy `.env.example` to `.env` and fill in `PARAM2_API_URL` and `PARAM2_API_KEY` from the BharatGen access email. Set `APP_MODE=competition`.
+1. Copy `.env.example` to `.env` and set `PARAM2_API_URL` and `PARAM2_API_KEY` to your Param 2 endpoint and key. Set `APP_MODE=competition`.
 2. `python -m scripts.import_scholarships`, then `python -m scripts.generate_embeddings`. The second command embeds every passage once and stores the vectors; only new or changed passages are embedded again later.
 3. Start the backend and frontend. `GET /api/v1/search/status` should show `"mode": "param2"` with all passages embedded.
 4. Optional: `python -m evaluation.run_evaluation --sweep-thresholds` to re-check the threshold.
