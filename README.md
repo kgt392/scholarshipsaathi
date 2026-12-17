@@ -8,7 +8,7 @@ Built for the **BharatGen Embeddathon 2026, IIT Bombay**. The only AI model in t
 
 ---
 
-> **Videos:** [2-minute explainer](extra/scholarshipsaathi_explainer.mp4) · [7-minute app demo: Hindi and Marathi questions on the English page, filters, then the full walkthrough](extra/scholarshipsaathi_app_demo.mp4) · **Evaluation:** [results](evaluation/evaluation_results.md), including a keyword-search comparison
+> **Videos (YouTube):** [▶ 2-minute explainer](https://youtu.be/gCtuUg9QxAU) · [▶ 7-minute app demo](https://youtu.be/r_s9TyE8ZGQ): Hindi and Marathi questions on the English page, filters, then the full walkthrough. Also in [`extra/`](extra/) · **Evaluation:** [results](evaluation/evaluation_results.md), including a keyword-search comparison
 
 ## Contents
 1. [The problem](#the-problem)

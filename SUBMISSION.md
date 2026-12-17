@@ -34,7 +34,9 @@ English, Hindi (including romanised Hinglish), Marathi: 64 labelled queries. Sea
 _(Hugging Face Space URL once deployed; check that it opens in a private window)_
 
 **9. Presentation link (optional)**
-_(optional; the explainer and demo videos are in `extra/` in the repo)_
+Explainer video: https://youtu.be/gCtuUg9QxAU
+App demo video: https://youtu.be/r_s9TyE8ZGQ
+(Both are also in the repo's `extra/` folder.)
 
 ## Inside the repo
 
