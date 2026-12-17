@@ -16,3 +16,7 @@ The Space builds directly from the public GitHub repository.
    - serves the Streamlit app on port 7860.
 
 The API key stays server-side, so visitors never see it. If Param 2 is unreachable, search returns a clear "unavailable" message, and browsing, filters, bookmarks, comparison and reminders keep working.
+
+## Render (free plan)
+
+[`render.yaml`](../../render.yaml) at the repository root defines the service. In Render, choose **New → Blueprint**, select this repository, and enter `PARAM2_API_URL` and `PARAM2_API_KEY` when prompted. Render builds the same Dockerfile and serves the app on its `PORT`.

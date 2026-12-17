@@ -1,0 +1,14 @@
+# One-click deployment on Render (free plan): Dashboard -> New -> Blueprint -> this repository.
+services:
+  - type: web
+    name: scholarshipsaathi
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/huggingface/Dockerfile
+    dockerContext: .
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PARAM2_API_URL
+        sync: false
+      - key: PARAM2_API_KEY
+        sync: false
