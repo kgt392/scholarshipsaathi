@@ -195,22 +195,27 @@ Mock results must never be presented as semantic search, and mock evaluations ar
 
 ## Data sources and verification
 
-All 46 records in `data/scholarships_official.json` come from **official government sources only**: central and state portals, ministries, UGC, AICTE, DST and PIB. No aggregators or blogs are used. Each record stores its official `source_url`, `source_title`, an excerpt, and a `verification_status`:
+All **117 records** in `data/scholarships_official.json` are linked to an **official government source**:
+- the National Scholarship Portal, MahaDBT and Telangana ePASS;
+- central ministries, UGC, AICTE and state departments.
 
-| Status | Meaning | Count (15 Dec 2026) |
+No aggregators or blogs are used as sources. Each record stores its official `source_url`, `source_title`, an excerpt and a `verification_status`:
+
+| Status | Meaning | Count (17 Dec 2026) |
 |---|---|---|
-| `verified` | All key fields confirmed on the official source on `verified_on` | 0 |
-| `partially_verified` | Specific fields (quoted in `source_excerpt`) confirmed on an official page | 5 |
-| `unverified` | Compiled from official programme information but not yet re-checked on the live page | 41 |
+| `verified` | All key fields confirmed on the official source on `verified_on` | 5 |
+| `partially_verified` | Specific fields (quoted in `source_excerpt`) confirmed on an official page | 51 |
+| `unverified` | Taken from official programme information but not yet re-checked by hand on the live page | 61 |
 
-**Limitation:** on 15 Dec 2026, most official portals refused automated access. The failures included HTTP 403/503, timeouts and TLS certificate errors on sites such as education.gov.in, socialjustice.gov.in, tribal.nic.in, aicte-india.org, ksb.gov.in, wbkanyashree.gov.in, myscheme.gov.in and pmrf.in. Every attempt and its result is logged in [`data/source_registry.json`](data/source_registry.json).
+56 records carry a `verified_on` date. **18 records** had gaps (documents, deadlines, process) filled from a web search of public sources on 16 Dec 2026. Their `source_title` says so, and they are counted as `unverified` (see [`data/README_DATA.md`](data/README_DATA.md)).
 
-Because of this:
+**Why not everything is verified yet:** many official portals refused automated access. The errors included HTTP 403/503, timeouts and TLS certificate errors on sites such as education.gov.in, socialjustice.gov.in, tribal.nic.in, aicte-india.org and myscheme.gov.in. Every attempt and its result is logged in [`data/source_registry.json`](data/source_registry.json).
 
-- Deadlines and "open" status are set **only** where an official page confirmed them. Currently 3 schemes have a confirmed deadline and open status, taken from the National Scholarship Portal home page.
-- Every other record has `application_status: "unknown"`.
-- Fields that could not be confirmed say "Not stated" instead of guessing.
-- The UI badges every record with its verification status.
+How the app handles this:
+- Application status: 24 schemes are marked open and 6 closed (closed ones are labelled), from their official pages. The other 87 are `unknown`.
+- Deadlines: 28 schemes have a specific deadline date. The rest carry a `deadline_note` describing the usual cycle; no dates are invented.
+- Generic document lists are labelled "Usually required: …".
+- The UI badges every record with its verification status and always links to the official page, so students confirm details at the source before applying.
 
 **Updating records (admin process):**
 1. Edit or add a record in `data/scholarships_official.json` (same field names; `id` is a stable slug).
