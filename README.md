@@ -8,6 +8,8 @@ Built for the **BharatGen Embeddathon 2026, IIT Bombay**. The only AI model in t
 
 ---
 
+> **Live demo:** https://scholarshipsaathi.onrender.com (free hosting; the first visit may take about a minute to wake up)
+>
 > **Videos (YouTube):** [▶ 2-minute explainer](https://youtu.be/gCtuUg9QxAU) · [▶ 7-minute app demo](https://youtu.be/r_s9TyE8ZGQ): Hindi and Marathi questions on the English page, filters, then the full walkthrough. Also in [`extra/`](extra/) · **Evaluation:** [results](evaluation/evaluation_results.md), including a keyword-search comparison
 
 ## Contents
