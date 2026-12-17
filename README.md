@@ -26,7 +26,7 @@ Built for the **BharatGen Embeddathon 2026, IIT Bombay**. The only AI model in t
 13. [Environment variables](#environment-variables)
 14. [Testing](#testing)
 15. [Evaluation methodology](#evaluation-methodology)
-16. [Languages tested](#languages-tested) · [Competition compliance](#competition-compliance)
+16. [Repository layout](#repository-layout) · [Languages tested](#languages-tested) · [Competition compliance](#competition-compliance)
 17. [Credits](#credits)
 18. [Running with Param 2 (fresh setup)](#running-with-param-2-fresh-setup)
 19. [Known limitations](#known-limitations)
@@ -390,6 +390,18 @@ Keyword search does reasonably on English, because the scheme text is mostly Eng
 **Threshold choice (`SEARCH_MIN_SCORE = 0.55`).** From the sweep, recall is unchanged from 0.10 up to 0.60, and no-result accuracy reaches 1.0 from 0.50. The best-scoring off-topic query scored 0.46, and the lowest top-1 score of any answerable query was 0.64. 0.55 sits in the middle of that gap. Scores are similarity values, not probabilities of eligibility.
 
 **Limitations seen.** Romanised Hindi/Marathi queries ("mujhe engineering ke liye scholarship chahiye") are the weakest group. Broad queries ("scholarship for girls") have many correct answers, so Recall@5 is capped by the five slots. For engineering queries, the AICTE schemes (Pragati, Swanath) ranked 10th and 12th in our spot check. Their text says "technical education", not "engineering". Full per-query results are in `evaluation/results_param2.json`. A spot check with six plain-language queries, ranks included, is in [`evaluation/evaluation_results.md`](evaluation/evaluation_results.md).
+
+## Repository layout
+
+| Checklist location | In this repo |
+|---|---|
+| `README.md` | this file |
+| `.env.example` | variable names only (the key goes in the form, never in the repo) |
+| `.gitignore` | lists `.env` and `.env.*` |
+| `requirements.txt` | Python dependencies |
+| `src/` (all code) | **`backend/`** (FastAPI API, search, Param 2 client, database) and **`frontend/`** (Streamlit interface), plus `scripts/` (import, embed, validate) and `tests/` (127 tests). See [`src/README.md`](src/README.md) |
+| `evaluation/` | 64 labelled queries, Param 2 outputs and results, keyword-search (BM25) comparison |
+| `extra/` | explainer and app demo videos |
 
 ## Languages tested
 
