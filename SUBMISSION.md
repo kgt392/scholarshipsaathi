@@ -1,35 +1,64 @@
-# ScholarshipSaathi — submission sheet
+# ScholarshipSaathi — submission form answers
 
-BharatGen Embeddathon 2026 (IIT Bombay / Techfest). Submissions close **6 pm IST, 17 Dec 2026**; API access ends at the same time.
+Form: bharatgen.com/events/embeddathon/submissions/ · closes **9 pm IST, 17 Dec 2026** · the team lead submits once.
 
-| Form field | Answer |
+## Your project
+
+**1. Project name**
+ScholarshipSaathi
+
+**2. Use case**
+Indian students miss scholarships they qualify for because the information is spread over dozens of government portals, written in official English jargon ("post-matric", "freeship", "non-creamy layer"). A student in Nashik types "मला पदव्युत्तर शिक्षणासाठी शिष्यवृत्ती हवी आहे" (I need a scholarship for my postgraduate studies). ScholarshipSaathi returns the Eklavya Scholarship and the National Scholarship for PG Studies, with eligibility, deadline and the official MahaDBT/NSP link, even though those schemes are written in English.
+
+**3. What it does (2–3 lines)**
+It searches 117 official central and state scholarship schemes by meaning, not keywords. Param 2 Embedding turns the student's question, in any Indian language, and every scheme passage into vectors, and cosine similarity ranks the schemes. Off-topic questions fall below a 0.55 cut-off and get "no relevant scholarship" instead of a wrong answer.
+
+**4. Who it's for**
+School and college students, and their parents, across India, especially first-generation learners who are more comfortable in Hindi, Marathi or another Indian language than in English. Also teachers, NGO workers and college scholarship cells who help students apply.
+
+**5. Future plans / vision**
+- Verify every scheme against its official notification and add all states' schemes.
+- Profile-based matching that checks income, category and marks.
+- Deadline alerts by SMS or WhatsApp.
+- A voice search front end.
+- An interface in all 22 scheduled languages.
+- Run Param 2 locally from the open weights so the service doesn't depend on the event API.
+
+**6. GitHub repository link**
+https://github.com/kgt392/scholarshipsaathi (make it **public** before submitting)
+
+**7. Languages tested on**
+English, Hindi (including romanised Hinglish), Marathi: 64 labelled queries. Search accepts all 22 scheduled languages + English; the others were not formally evaluated.
+
+**8. Live demo link (optional, preferred)**
+_(Hugging Face Space URL once deployed; check that it opens in a private window)_
+
+**9. Presentation link (optional)**
+_(optional; the explainer and demo videos are in `extra/` in the repo)_
+
+## Inside the repo
+
+**10. README.md**: present. It covers what the app does and for whom, how to run it, every model call, results, languages tested and credits.
+**11. Evaluation**: `evaluation/` holds 64 labelled test queries, real outputs and results, plus a **keyword-search (BM25) comparison**:
+- Param 2: Recall@5 0.739 and MRR 0.826.
+- Keyword search: Recall@5 0.403 and MRR 0.526.
+- Cross-language success: 0.885 for Param 2 vs 0.500 for keyword search.
+- Off-topic rejection: 1.0 for Param 2 vs 0.0 for keyword search.
+
+## Your team
+
+| Field | Answer |
 |---|---|
-| Team ID | TM-6B3A39CB165 |
-| Competition ID | BGA-DAC5730D2A3E |
-| Team | Solo |
-| Product name | ScholarshipSaathi |
-| GitHub repository | https://github.com/kgt392/scholarshipsaathi |
-| README | https://github.com/kgt392/scholarshipsaathi#readme |
-| Evaluation | https://github.com/kgt392/scholarshipsaathi/blob/main/evaluation/evaluation_results.md |
-| Demo link | _(recorded walkthrough video link; optional)_ |
-| AI model used | BharatGen **Param 2 Embedding 1B** (`param2-embedding`), via the event API. No other AI model. |
-| API key used | The team's event key from techfest26.bharatgen.com. Copy it from your local `.env` (`PARAM2_API_KEY`) straight into the official form; it is never stored in the repository. |
+| 12. API key used | Copy `PARAM2_API_KEY` from your local `.env` into the form. It is never in the repo. |
+| 13. Solo or team, and team name | Solo; team name = _your full name_ |
+| 14. Techfest Team ID and Competition ID | TM-6B3A39CB165 · BGA-DAC5730D2A3E |
+| 15. Full names of all members | _your full name, as on the certificate_ |
+| 16. Team lead's email and phone | _fill in_ |
+| 17. Team background | _tech / non-tech / mixed_ |
+| 18. In person or online | _fill in_ |
+| 19. Age | _fill in_ |
 
-## One-line description
+## Confirm
 
-Finds government scholarships by meaning, in English, Hindi, Marathi and other Indian languages, and links each result to its official source. Param 2 Embedding is the only AI model in the product.
-
-## Short description (≈100 words)
-
-Students miss scholarships because the information is spread over dozens of English-only government portals. ScholarshipSaathi puts 117 central and state schemes in one place. A student describes their situation in their own language, for example "मला पदव्युत्तर शिक्षणासाठी शिष्यवृत्ती हवी आहे". Param 2 Embedding matches the meaning against each scheme's eligibility, benefits and process text, so a Hindi or Marathi question finds English scheme text. Each result shows why it matched, the deadline, and the official link. Off-topic questions return nothing instead of a wrong answer. Bookmarks, comparison of up to three schemes, reminders and search history are included. The product generates no text: it only finds and shows official content.
-
-## Model calls (also in the README)
-
-1. **Indexing:** `scripts/generate_embeddings.py` embeds each scheme passage once (batches of 16), and the vectors are stored in SQLite with `model_id`.
-2. **Search:** `POST /api/v1/search` embeds the user's query once, with the instruction "Retrieve text based on user query." (query vectors are cached in memory).
-
-There are no other model calls: no LLM, translation, re-ranker or other embedding model.
-
-## Results (real Param 2 run, 16 Dec 2026)
-
-Recall@5 **0.739** · MRR@10 **0.826** · cross-language success **0.885** · off-topic rejection **1.0** (64 labelled queries in English, Hindi and Marathi).
+**20. Declaration**: true. Param 2 Embedding is the only AI model in the product, and the README lists every model call (indexing and query embedding). The work is our own.
+**21. Judging**: agree.

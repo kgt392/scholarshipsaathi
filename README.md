@@ -8,6 +8,8 @@ Built for the **BharatGen Embeddathon 2026, IIT Bombay**. The only AI model in t
 
 ---
 
+> **Videos:** [2-minute explainer](extra/scholarshipsaathi_explainer.mp4) · [4-minute app demo in English, Hindi and Marathi](extra/scholarshipsaathi_app_demo.mp4) · **Evaluation:** [results](evaluation/evaluation_results.md), including a keyword-search comparison
+
 ## Contents
 1. [The problem](#the-problem)
 2. [Key features](#key-features)
@@ -24,7 +26,7 @@ Built for the **BharatGen Embeddathon 2026, IIT Bombay**. The only AI model in t
 13. [Environment variables](#environment-variables)
 14. [Testing](#testing)
 15. [Evaluation methodology](#evaluation-methodology)
-16. [Competition compliance](#competition-compliance)
+16. [Languages tested](#languages-tested) · [Competition compliance](#competition-compliance)
 17. [Credits](#credits)
 18. [Running with Param 2 (fresh setup)](#running-with-param-2-fresh-setup)
 19. [Known limitations](#known-limitations)
@@ -367,11 +369,33 @@ python -m evaluation.run_evaluation --sweep-thresholds  # metrics at thresholds 
 - **Cross-language success: 0.885.** A Hindi or Marathi question finds a correct English-language scheme in the top 5 in 23 of 26 cases.
 - **No-result accuracy: 1.0.** All 6 off-topic questions correctly return nothing.
 
+### Compared with keyword search (same queries, same passages)
+
+`python -m evaluation.keyword_baseline` ranks the same 514 passages with BM25 keyword matching, with no model (`evaluation/results_keyword_bm25.json`).
+
+| | Param 2 Embedding | Keyword search (BM25) |
+|---|---|---|
+| Recall@5 (all) | **0.739** | 0.403 |
+| MRR@10 (all) | **0.826** | 0.526 |
+| English Recall@5 | **0.748** | 0.671 |
+| Hindi Recall@5 | **0.701** | 0.272 |
+| Marathi Recall@5 | **0.772** | 0.440 |
+| Cross-language success | **0.885** | 0.500 |
+| Off-topic queries correctly answered with nothing | **1.0** | 0.0 |
+
+Keyword search does reasonably on English, because the scheme text is mostly English. It falls apart when the student's words differ from the official words, which is the usual case for Hindi and Marathi questions. It also returns *something* for every off-topic question, because any shared word counts as a match. Param 2 nearly doubles Hindi recall and lets us reject off-topic questions with a similarity cut-off.
+
 **Label update (v2), stated openly.** The first 24 queries were written when the dataset had 46 schemes. After 31 more official schemes were added, 39 of them were added to 19 queries' expected answers where the scheme's own data clearly fits (education level, category, state, purpose). Labels were decided from the scheme data, not from model output, and every addition is listed per query in `labels_added_v2`. With the **original labels** (and the earlier 77-scheme dataset) the scores were Recall@5 0.763, MRR@10 0.759, cross-language 0.769 and no-result 1.0 (`evaluation/results_param2_original_labels.json`). With the v2 labels on 77 schemes they were Recall@5 0.768, MRR@10 0.862. Adding 40 more state schemes (see Data sources) lowered the scores slightly, because more schemes now compete for the top five and the newest state schemes are not yet in the expected-answer lists.
 
 **Threshold choice (`SEARCH_MIN_SCORE = 0.55`).** From the sweep, recall is unchanged from 0.10 up to 0.60, and no-result accuracy reaches 1.0 from 0.50. The best-scoring off-topic query scored 0.46, and the lowest top-1 score of any answerable query was 0.64. 0.55 sits in the middle of that gap. Scores are similarity values, not probabilities of eligibility.
 
 **Limitations seen.** Romanised Hindi/Marathi queries ("mujhe engineering ke liye scholarship chahiye") are the weakest group. Broad queries ("scholarship for girls") have many correct answers, so Recall@5 is capped by the five slots. For engineering queries, the AICTE schemes (Pragati, Swanath) ranked 10th and 12th in our spot check. Their text says "technical education", not "engineering". Full per-query results are in `evaluation/results_param2.json`. A spot check with six plain-language queries, ranks included, is in [`evaluation/evaluation_results.md`](evaluation/evaluation_results.md).
+
+## Languages tested
+
+- **Evaluated with labelled queries:** English (11), Hindi including romanised Hinglish (26), Marathi (27). 64 queries in total, see [Evaluation](#evaluation-methodology).
+- **Supported for search:** all 22 scheduled Indian languages plus English, because Param 2 Embedding is multilingual and the app auto-detects the script. We did not evaluate the other 19 languages with labelled queries. BharatGen notes that Manipuri is still weak for this model.
+- **App interface:** English, Hindi and Marathi. All interface text was written by us; no translation model is used.
 
 ## Competition compliance
 

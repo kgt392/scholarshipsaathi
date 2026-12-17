@@ -1,0 +1,13 @@
+# Extra: videos
+
+- `scholarshipsaathi_explainer.mp4` (2:00): animated explainer covering the problem, the multilingual idea, how a query travels through Param 2 Embedding to the results, features, and the evaluation numbers. Built with HyperFrames (HTML to video).
+- `scholarshipsaathi_app_demo.mp4` (4:46): screen recording of the real app running locally against the live Param 2 API:
+  1. English search, scheme details, Save, Compare and a reminder.
+  2. The whole app in हिन्दी, with a Hindi search.
+  3. The app in मराठी, with a Marathi search and details.
+  4. An off-topic query returning nothing.
+  5. A quick-start tile, then the Saved, Compare, Reminders, History and About pages.
+
+  It was recorded with Playwright; the captions and cursor marks were added for the viewer.
+
+Background music in both videos comes from the HeyGen music library.

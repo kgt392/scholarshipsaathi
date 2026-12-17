@@ -17,6 +17,18 @@ Nothing in this file was estimated or edited by hand. The numbers come from `pyt
 
 The query set and expected scheme IDs are in `eval_queries.json`. Definitions and the label history are in the README section "Evaluation methodology".
 
+## 1b. Compared with keyword search (BM25, no model)
+
+Same 64 queries, same 514 passages (`python -m evaluation.keyword_baseline`, `results_keyword_bm25.json`).
+
+| | Param 2 Embedding | Keyword search (BM25) |
+|---|---|---|
+| Recall@5 (all) | **0.739** | 0.403 |
+| MRR@10 (all) | **0.826** | 0.526 |
+| English / Hindi / Marathi Recall@5 | **0.748 / 0.701 / 0.772** | 0.671 / 0.272 / 0.440 |
+| Cross-language success | **0.885** | 0.500 |
+| Off-topic correctly answered with nothing | **1.0** | 0.0 |
+
 ## 2. Spot check: six plain-language queries
 
 For each query, "relevant" means the scheme's own data matches the request (education level, purpose and target group). The rank given is the first relevant result.
